@@ -2,85 +2,85 @@
   "header": {
     "badge": "Disponible para nuevos proyectos",
     "title": "Ingeniero de Software Senior",
-    "roles": ["Ingeniero Informático", "Desarrollo de Software", "Administrador de Sistemas"],
-    "description": "Ingeniero Informático con más de 12 años de experiencia. Especializado en el diseño de arquitecturas robustas, automatización de procesos industriales y desarrollo de agentes autónomos.",
+    "roles": ["Ingeniero Informático", "Full-Stack Engineer", "AI & Backend Architect"],
+    "description": "Ingeniero Informático con más de 12 años de experiencia. Especializado en el diseño de arquitecturas escalables, automatización de procesos industriales mediante IA multimodal, desarrollo de agentes autónomos y sistemas en tiempo real de alta disponibilidad.",
     "profileTitle": "Perfil Profesional",
-    "profileDesc": "Mi enfoque principal es la lógica de negocio robusta, la estabilidad del sistema y la eficiencia operativa. Soy experto en transformar datos no estructurados en información operativa mediante motores de reglas complejos.",
+    "profileDesc": "Mi enfoque principal es la lógica de negocio robusta, la resiliencia del sistema y la eficiencia operativa. Experto en transformar datos no estructurados en flujos operativos mediante motores de reglas complejos, arquitecturas event-driven y testing riguroso.",
     "spec": "Especialización",
-    "specDesc": "Agentes autónomos, Big Data y Cloud Orchestration.",
+    "specDesc": "Agentes Autónomos de IA, Arquitecturas Real-Time (WebSockets), Big Data, Cloud & Testing Automatizado.",
     "location": "Miami, FL",
     "printBtn": "Imprimir / Descargar CV"
   },
   "experience": {
     "title": "Experiencia Laboral",
-    "role": "Ingeniero de Software Independiente",
+    "role": "Ingeniero de Software Senior / Arquitecto de Soluciones",
     "period": "2012 – Presente",
-    "summary": "Desarrollo de soluciones técnicas personalizadas enfocadas en la optimización de flujos de trabajo y la automatización inteligente.",
+    "summary": "Liderazgo técnico en el diseño, desarrollo y despliegue de soluciones integrales, plataformas de misión crítica y automatización inteligente.",
     "items": [
       {
-        "title": "Orquestación de Agentes IA",
-        "desc": "Diseño de flujos de trabajo autónomos que integran LLMs (Gemini) con APIs industriales para la toma de decisiones basada en datos."
+        "title": "Orquestación de Agentes IA & Visión Multimodal",
+        "desc": "Diseño de flujos autónomos integrando LLMs (Google Gemini Pro/Vision) con APIs industriales, procesando documentos no estructurados (PDFs, Excel) y automatizando alertas vía WhatsApp y Gmail."
       },
       {
-        "title": "Sistemas de Misión Crítica",
-        "desc": "Desarrollo de motores de validación lógica para procesos industriales y plataformas financieras (ICO/KYC) con alta disponibilidad."
+        "title": "Sistemas de Misión Crítica & Real-Time",
+        "desc": "Desarrollo de motores de combate en tiempo real con WebSockets (Socket.io) en NestJS, validación lógica multicapa para producción industrial y plataformas financieras seguras (ICO/KYC)."
       },
       {
-        "title": "Arquitecturas de Datos",
-        "desc": "Modelado de bases de datos relacionales y no relacionales escalables, optimizadas para consultas complejas y auditoría en tiempo real."
+        "title": "Arquitecturas de Datos & Rendimiento",
+        "desc": "Modelado de bases de datos relacionales y NoSQL (MongoDB 7 con pipelines de agregación, PostgreSQL, MySQL) utilizando ORMs avanzados como Prisma 6 y TypeORM."
       },
       {
-        "title": "Ingeniería Full-Cycle",
-        "desc": "Liderazgo técnico en todo el ciclo de vida del software, desde la conceptualización hasta la automatización de despliegues (CI/CD)."
+        "title": "Ingeniería Full-Cycle, Testing & CI/CD",
+        "desc": "Ciclo completo de ingeniería con testing exhaustivo (Vitest, Jest, Playwright E2E, Supertest), containerización con Docker y despliegues continuos automatizados con GitHub Actions."
       }
     ]
   },
   "projects": {
     "title": "Proyectos & Innovación",
     "evolutionTitle": "Evolución Tecnológica del Portfolio",
-    "evolutionDesc1": "Este portfolio refleja mi dominio en el desarrollo Full-Stack y la integración de Inteligencia Artificial.",
-    "evolutionDesc2": "Utilizo React 19 con Vite para interfaces ultrarrápidas, complementado con Node.js y NestJS en el backend para una lógica de negocio robusta y escalable.",
-    "evolutionDesc3": "He integrado Google Gemini AI para la automatización de procesamiento de datos complejos y WhatsApp Meta API para notificaciones en tiempo real.",
+    "evolutionDesc1": "Este portfolio refleja mi dominio integral en ingeniería Full-Stack, arquitecturas reactivas en tiempo real e Inteligencia Artificial aplicada.",
+    "evolutionDesc2": "Implemento React 19 y React 18 con Vite para interfaces de máximo rendimiento, complementado con NestJS 11, Node.js (Express 5), Symfony 7 y Laravel 12 en el backend.",
+    "evolutionDesc3": "He integrado Google Gemini Multimodal Vision para automatización industrial, WebSockets (Socket.io) para comunicación bidireccional en tiempo real, WhatsApp Meta API y suites de testing con Vitest y Playwright.",
     "newImplementations": "Nuevas Implementaciones",
     "items": [
       {
-        "title": "Tuuci Agent: Automatización Industrial IA",
-        "description": "Ecosistema inteligente de orquestación industrial de nivel empresarial. Implementa un motor de extracción basado en visión e IA para transformar pedidos PDF complejos en datos operativos con 100% de precisión. Cuenta con un sistema de 'Validación Lógica Multicapa' y notificaciones en tiempo real vía WhatsApp Oficial.",
-        "tech": "Node.js, Google Gemini Pro, Meta WhatsApp Cloud API, Gmail API, MongoDB, React 19, Framer Motion"
+        "title": "TUUCI Operations Platform: IA & Gestión Industrial",
+        "description": "Plataforma integral de orquestación industrial. Combina un agente inteligente con Google Gemini Vision para extracción automatizada de PDFs complejos, un motor de reglas multicapa para validación de inventario y pedidos en tiempo real, control de stock por BIN/WIP/Pasillo, módulos de Carruseles y Bases, diseño de impresión de movimientos y notificaciones automáticas vía Meta WhatsApp Cloud API y Gmail API.",
+        "tech": "Node.js 22, Express 5, Google Gemini Vision, MongoDB 7, Meta WhatsApp API, Gmail API, React 18, Tailwind CSS, Recharts, Vitest, Playwright, Docker"
       },
       {
-        "title": "Plataforma de Tokenización & Crowdfunding",
-        "description": "Infraestructura financiera de alta disponibilidad para preventa de tokens. Diseñada bajo principios de 'Security-First' con validación de esquemas mediante Zod y gestión de estados complejos. Incluye un flujo de KYC automatizado con almacenamiento encriptado.",
-        "tech": "Express, Prisma ORM, PostgreSQL, Zod, TanStack Query, Zustand, JWT"
+        "title": "ChronoWar: Card Combat Arena (Real-Time WebSockets)",
+        "description": "Juego de estrategia táctico con motor de combate Match-3 reactivo y multijugador en tiempo real con WebSockets (Socket.io). Tablero 8×8 con 4 razas, cascadas dinámicas con multiplicadores de combo, IA enemiga con ponderación racial, sistema de habilidades en JSON, mecánicas de veneno/escudo/curación y arquitectura backend modular en NestJS con TypeORM y MySQL/PostgreSQL.",
+        "tech": "React 19, TypeScript, NestJS 11, Socket.io, TypeORM, MySQL, PostgreSQL, Zustand, Framer Motion, Styled Components, Vite"
       },
       {
-        "title": "ChronoWar: Card Combat Arena",
-        "description": "Juego de estrategia táctico con motor de combate Match-3 completo: tablero 8×8 con 4 razas, sistema de cascadas y combos con multiplicadores dinámicos, IA enemiga con evaluación de movimientos ponderada por raza, sistema de habilidades dinámicas cargadas desde JSON, mecánicas de veneno/escudo/curación, y arquitectura modular con lógica de combate separada en utilidades reutilizables.",
-        "tech": "React 19, TypeScript, Styled Components, Vite, Node.js, NestJS, TypeORM, MySQL, Supabase, Framer Motion"
+        "title": "Plataforma de Tokenización & Crowdfunding (KYC / ICO)",
+        "description": "Infraestructura financiera de alta disponibilidad para preventa de tokens y gestión de inversores. Diseñada con enfoque 'Security-First': validación estricta de esquemas con Zod, gestión de estado asíncrono con TanStack Query v5 y Zustand, autenticación JWT con control de tasa (rate-limiting) y flujo de verificación KYC automatizado con almacenamiento encriptado.",
+        "tech": "Express, TypeScript, Prisma ORM 6, PostgreSQL, Zod, TanStack Query v5, Zustand, React, Tailwind CSS"
       },
       {
-        "title": "Algoritmos de Trading (MT4 – MQL4)",
-        "description": "Sistemas de trading cuantitativo de nivel institucional. Implementa cobertura (hedging), monitoreo dinámico de spreads y protección de equidad, con gestión de riesgo avanzada: objetivo de beneficio, trailing stop, y mapa de tickets para optimizar cierres. Evalúa múltiples indicadores (EMA, MACD, RSI, Ichimoku, Bollinger, ZigZag) y utiliza IA para señalizar compras/ventas. Diseñado para operar autónomamente en mercados de alta volatilidad con latencia mínima.",
-        "tech": "MQL4, C++, MetaTrader 4, Gestión Avanzada de Riesgo, Análisis Multi-Indicador"
+        "title": "Algoritmos de Trading Cuantitativo (MT4 – MQL4)",
+        "description": "Sistemas de trading cuantitativo automatizado de nivel institucional. Implementa cobertura (hedging), monitoreo adaptativo de spreads, protección estricta de equidad, mapas de tickets para cierre optimizado y trailing stop dinámico. Integra análisis técnico multitemporal (EMA, MACD, RSI, Ichimoku, Bollinger, ZigZag) para ejecución de alta precisión y mínima latencia.",
+        "tech": "MQL4, MetaTrader 4, Quantitative Analysis, Risk Management Engine, Multi-Indicator Analysis"
       },
       {
-        "title": "AEI Fundición: Monitoreo de Producción Industrial",
-        "description": "Sistema industrial de monitorización en tiempo real para el seguimiento del proceso de fundición y mezclado. Controla fases ('trompos') calculando volúmenes de colada, duraciones operativas y eficiencias. Incluye una API REST integrada con autenticación JWT (LexikJWT) para interoperabilidad móvil/web, y un servicio automatizado de alertas de correo electrónico ante anomalías de producción.",
-        "tech": "Symfony 5.3, PHP, JWT Auth, KnpPaginator, Doctrine ORM, Mailer, PostgreSQL"
+        "title": "AEI Fundición: Monitoreo Industrial (Symfony 7 & Laravel 12)",
+        "description": "Sistema industrial de monitorización y trazabilidad en tiempo real para el proceso de fundición y mezclado. Desarrollado en dos implementaciones completas e idénticas (Symfony 7 y Laravel 12) para demostrar dominio en ambos ecosistemas. Controla fases ('trompos') calculando volúmenes de colada, duraciones operativas y eficiencias con interfaces reactivas en Alpine.js y Tailwind CSS.",
+        "tech": "Symfony 7.4 / Laravel 12, PHP 8+, Tailwind CSS, Alpine.js, Doctrine / Eloquent ORM, SQLite"
       },
       {
         "title": "AEI Sislog: Control de Logística y Almacén",
         "description": "Plataforma corporativa para el control de entrada de mercancías y planificación logística ('SISLOG'). Integra autenticación unificada por LDAP corporativo. Automatiza la importación de datos a través de hojas de cálculo de gran tamaño (PhpSpreadsheet), gestionando facturas de importación/locales, listas de empaque, números de BL (conocimiento de embarque) y partes de entrada.",
-        "tech": "Symfony 5.2, PHP, LDAP, PhpSpreadsheet, KnpPaginator, Doctrine ORM, MySQL"
+        "tech": "Symfony 5.2, PHP, LDAP SSO, PhpSpreadsheet, KnpPaginator, Doctrine ORM, MySQL"
       }
     ]
   },
   "skills": {
     "title": "Habilidades Técnicas",
-    "backend": "Arquitectura Backend",
-    "frontend": "Desarrollo Frontend",
-    "devops": "Infraestructura & DevOps",
-    "ai": "IA & Automatización"
+    "backend": "Arquitectura Backend & Real-Time",
+    "frontend": "Desarrollo Frontend & Visualización",
+    "devops": "Infraestructura, DevOps & Testing",
+    "ai": "IA, Visión & Automatización"
   },
   "education": {
     "title": "Educación",
@@ -93,11 +93,11 @@
     "spanish": "Español",
     "native": "Nativo",
     "english": "Inglés",
-    "basic": "Básico / Técnico"
+    "basic": "Técnico / Profesional"
   },
   "contact": {
     "title": "¿Hablamos?",
-    "desc": "Estoy siempre abierto a discutir nuevos proyectos, ideas creativas u oportunidades para ser parte de tus visiones.",
+    "desc": "Estoy siempre abierto a discutir nuevos proyectos, desafíos técnicos u oportunidades de colaboración de alto impacto.",
     "emailBtn": "Enviar Email"
   },
   "footer": {

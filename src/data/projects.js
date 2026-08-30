@@ -1,62 +1,62 @@
 export const projects = [
     {
         es: {
-            title: "Ecosistema de Automatización de Pedidos (Gmail-PDF-Agent)",
-            description: "Agente inteligente de orquestación industrial. Implementa un motor de extracción basado en visión e IA para transformar PDFs no estructurados en datos operativos. Logro técnico: Sistema de 'Validación Lógica Multicapa' que cruza datos de inventario y pedidos en tiempo real, con notificaciones automatizadas vía WhatsApp Oficial y Email."
+            title: "TUUCI Operations Platform: IA & Gestión Industrial",
+            description: "Plataforma integral de orquestación industrial. Combina un agente inteligente con Google Gemini Vision para extracción automatizada de PDFs complejos, un motor de reglas multicapa para validación de inventario y pedidos en tiempo real, control de stock por BIN/WIP/Pasillo, módulos de Carruseles y Bases, diseño de impresión de movimientos y notificaciones automáticas vía Meta WhatsApp Cloud API y Gmail API."
         },
         en: {
-            title: "Order Automation Ecosystem (Gmail-PDF-Agent)",
-            description: "Industrial intelligent orchestration agent. Implements an AI-powered vision and extraction engine to transform unstructured PDFs into operational data. Technical achievement: 'Multi-layer Logic Validation' system that cross-references inventory and order data in real-time, with automated notifications via WhatsApp Official and Email."
+            title: "TUUCI Operations Platform: AI & Industrial Management",
+            description: "End-to-end industrial orchestration platform. Integrates an AI agent with Google Gemini Vision for automated PDF parsing, a multi-layer business rules engine for real-time inventory and order validation, BIN/WIP/Aisle stock tracking, Carousel and Base modules, printable movement manifests, and automated notifications via Meta WhatsApp Cloud API and Gmail API."
         },
-        tech: "Node.js, Google Gemini Pro, Meta WhatsApp Cloud API, Gmail API, MongoDB, GitHub Actions",
+        tech: "Node.js 22, Express 5, Google Gemini Vision, MongoDB 7, Meta WhatsApp API, Gmail API, React 18, Tailwind CSS, Recharts, Vitest, Playwright, Docker",
         image: "/projects-showcase/gmail-pdf-agent.png"
     },
     {
         es: {
-            title: "Plataforma de Tokenización & Crowdfunding (KYC/ICO)",
-            description: "Infraestructura financiera de alta disponibilidad para preventa de tokens. Diseñada bajo principios de 'Security-First' con validación de esquemas mediante Zod, gestión de estados complejos con TanStack Query y un flujo de KYC automatizado que procesa documentos de identidad y selfies con almacenamiento encriptado."
+            title: "ChronoWar: Card Combat Arena (Real-Time WebSockets)",
+            description: "Juego de estrategia táctico con motor de combate Match-3 reactivo y multijugador en tiempo real con WebSockets (Socket.io). Tablero 8×8 con 4 razas, cascadas dinámicas con multiplicadores de combo, IA enemiga con ponderación racial, sistema de habilidades en JSON, mecánicas de veneno/escudo/curación y arquitectura backend modular en NestJS con TypeORM y MySQL/PostgreSQL."
         },
         en: {
-            title: "Tokenization & Crowdfunding Platform (KYC/ICO)",
-            description: "High-availability financial infrastructure for token presales. Designed under 'Security-First' principles with schema validation using Zod, complex state management with TanStack Query, and an automated KYC flow that processes ID documents and selfies with encrypted storage."
+            title: "ChronoWar: Card Combat Arena (Real-Time WebSockets)",
+            description: "Tactical strategy game featuring a reactive Match-3 combat engine and real-time multiplayer via WebSockets (Socket.io). 8×8 board with 4 races, dynamic cascade combo multipliers, race-weighted AI opponent, JSON-driven skill trees, poison/shield/heal mechanics, and a modular NestJS backend architecture with TypeORM and MySQL/PostgreSQL."
         },
-        tech: "Express, Prisma ORM, PostgreSQL, Zod, TanStack Query, Zustand, JWT",
-        image: "/projects-showcase/ico-platform.png"
-    },
-    {
-        es: {
-            title: "ChronoWar: Card Combat Arena",
-            description: "Juego de estrategia táctico con motor de combate Match-3 completo: tablero 8×8 con 4 razas, sistema de cascadas y combos con multiplicadores dinámicos, IA enemiga con evaluación de movimientos ponderada por raza, sistema de habilidades dinámicas cargadas desde JSON, mecánicas de veneno/escudo/curación, y arquitectura modular con lógica de combate separada en utilidades reutilizables."
-        },
-        en: {
-            title: "ChronoWar: Card Combat Arena",
-            description: "Tactical strategy game featuring a full Match-3 combat engine: 8×8 board with 4 races, cascade and combo system with dynamic multipliers, AI opponent with race-weighted move evaluation, dynamic hero skill system loaded from JSON data, poison/shield/healing mechanics, and modular architecture with combat logic separated into reusable utility modules."
-        },
-        tech: "React 19, TypeScript, Styled Components, Vite, Node.js, NestJS, TypeORM, MySQL, Supabase, Framer Motion",
+        tech: "React 19, TypeScript, NestJS 11, Socket.io, TypeORM, MySQL, PostgreSQL, Zustand, Framer Motion, Styled Components, Vite",
         image: "/projects-showcase/chronowar.png"
     },
     {
         es: {
-            title: "Algoritmos de Trading (MT4 – MQL4)",
-            description: "Sistemas de trading cuantitativo de nivel institucional. Implementa cobertura (hedging), monitoreo dinámico de spreads y protección de equidad, con gestión de riesgo avanzada: objetivo de beneficio, trailing stop, y mapa de tickets para optimizar cierres. Evalúa múltiples indicadores (EMA, MACD, RSI, Ichimoku, Bollinger, ZigZag) y utiliza IA para señalizar compras/ventas. Diseñado para operar autónomamente en mercados de alta volatilidad con latencia mínima."
+            title: "Plataforma de Tokenización & Crowdfunding (KYC / ICO)",
+            description: "Infraestructura financiera de alta disponibilidad para preventa de tokens y gestión de inversores. Diseñada con enfoque 'Security-First': validación estricta de esquemas con Zod, gestión de estado asíncrono con TanStack Query v5 y Zustand, autenticación JWT con control de tasa (rate-limiting) y flujo de verificación KYC automatizado con almacenamiento encriptado."
         },
         en: {
-            title: "Trading Algorithms (MT4 – MQL4)",
-            description: "Institutional-level quantitative trading systems. Implements hedging, real-time spread monitoring, advanced risk management (target profit, trailing stop, ticket map), and evaluates multiple indicators (EMA, MACD, RSI, Ichimoku, Bollinger, ZigZag) with AI-driven signal generation. Designed for autonomous operation in high-volatility markets with minimal latency."
+            title: "Tokenization & Crowdfunding Platform (KYC / ICO)",
+            description: "High-availability financial infrastructure for token presales and investor onboarding. Engineered with a 'Security-First' paradigm: strict schema validation with Zod, asynchronous state management via TanStack Query v5 and Zustand, JWT authentication with rate-limiting, and an automated KYC verification flow with encrypted document storage."
         },
-        tech: "MQL4, MetaTrader 4, Advanced Risk Management, Multi-Indicator Analysis",
+        tech: "Express, TypeScript, Prisma ORM 6, PostgreSQL, Zod, TanStack Query v5, Zustand, React, Tailwind CSS",
+        image: "/projects-showcase/ico-platform.png"
+    },
+    {
+        es: {
+            title: "Algoritmos de Trading Cuantitativo (MT4 – MQL4)",
+            description: "Sistemas de trading cuantitativo automatizado de nivel institucional. Implementa cobertura (hedging), monitoreo adaptativo de spreads, protección estricta de equidad, mapas de tickets para cierre optimizado y trailing stop dinámico. Integra análisis técnico multitemporal (EMA, MACD, RSI, Ichimoku, Bollinger, ZigZag) para ejecución de alta precisión y mínima latencia."
+        },
+        en: {
+            title: "Quantitative Trading Algorithms (MT4 – MQL4)",
+            description: "Institutional-grade automated quantitative trading systems. Implements dynamic hedging, adaptive spread monitoring, strict equity protection, ticket mapping for optimized order execution, and dynamic trailing stops. Integrates multi-timeframe technical analysis (EMA, MACD, RSI, Ichimoku, Bollinger, ZigZag) for low-latency market execution."
+        },
+        tech: "MQL4, MetaTrader 4, Quantitative Analysis, Risk Management Engine, Multi-Indicator Analysis",
         image: "/projects-showcase/trading-bot.png"
     },
     {
         es: {
-            title: "AEI Fundición: Monitoreo de Producción (Symfony & Laravel)",
-            description: "Sistema industrial de monitorización en tiempo real para el seguimiento del proceso de fundición y mezclado. Desarrollado en dos versiones completas e idénticas (Symfony 7 y Laravel 12) para demostrar dominio en ambos ecosistemas. Controla fases ('trompos') calculando volúmenes de colada, duraciones operativas y eficiencias con interfaces reactivas en Alpine.js y Tailwind CSS."
+            title: "AEI Fundición: Monitoreo Industrial (Symfony 7 & Laravel 12)",
+            description: "Sistema industrial de monitorización y trazabilidad en tiempo real para el proceso de fundición y mezclado. Desarrollado en dos implementaciones completas e idénticas (Symfony 7 y Laravel 12) para demostrar dominio en ambos ecosistemas. Controla fases ('trompos') calculando volúmenes de colada, duraciones operativas y eficiencias con interfaces reactivas en Alpine.js y Tailwind CSS."
         },
         en: {
-            title: "AEI Fundición: Production Monitoring (Symfony & Laravel)",
-            description: "Industrial real-time monitoring system for casting and mixing tracking. Developed in two complete and identical versions (Symfony 7 and Laravel 12) to demonstrate mastery in both ecosystems. Manages production phases ('trompos') by calculating casting volumes, running duration, and efficiency metrics with reactive interfaces in Alpine.js and Tailwind CSS."
+            title: "AEI Fundición: Industrial Monitoring (Symfony 7 & Laravel 12)",
+            description: "Industrial real-time monitoring and traceability system for casting and mixing workflows. Developed in two complete and identical implementations (Symfony 7 and Laravel 12) showcasing dual-framework mastery. Monitors production phases calculating casting volumes, operational durations, and efficiencies with reactive Alpine.js and Tailwind CSS interfaces."
         },
-        tech: "Symfony 7.4 / Laravel 12, PHP, Tailwind CSS, Alpine.js, Doctrine / Eloquent ORM, SQLite",
+        tech: "Symfony 7.4 / Laravel 12, PHP 8+, Tailwind CSS, Alpine.js, Doctrine / Eloquent ORM, SQLite",
         image: "/projects-showcase/aei-fundicion.png"
     },
     {
@@ -68,7 +68,7 @@ export const projects = [
             title: "AEI Sislog: Logistics & Warehouse Control",
             description: "Enterprise platform for merchandise entry control and logistics planning ('SISLOG'). Integrates single sign-on via corporate LDAP. Automates data import from large Excel spreadsheets (PhpSpreadsheet), managing import/local invoices, packing lists, BL (Bill of Lading) numbers, and receiving logs."
         },
-        tech: "Symfony 5.2, PHP, LDAP, PhpSpreadsheet, KnpPaginator, Doctrine ORM, MySQL",
+        tech: "Symfony 5.2, PHP, LDAP SSO, PhpSpreadsheet, KnpPaginator, Doctrine ORM, MySQL",
         image: "/projects-showcase/aei-sislog.png"
     }
 ];

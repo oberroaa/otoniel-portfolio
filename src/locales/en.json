@@ -2,85 +2,85 @@
   "header": {
     "badge": "Available for new projects",
     "title": "Senior Software Engineer",
-    "roles": ["Computer Engineer", "Software Development", "Systems Administrator"],
-    "description": "Computer Engineer with over 12 years of experience. Specialized in designing robust architectures, industrial process automation, and autonomous agent development.",
+    "roles": ["Computer Engineer", "Full-Stack Engineer", "AI & Backend Architect"],
+    "description": "Computer Engineer with over 12 years of experience. Specialized in designing scalable architectures, industrial process automation via multimodal AI, autonomous agent development, and high-availability real-time systems.",
     "profileTitle": "Professional Profile",
-    "profileDesc": "My primary focus is robust business logic, system stability, and operational efficiency. I am an expert in transforming unstructured data into operational insights using complex rule engines.",
+    "profileDesc": "My primary focus is robust business logic, system resilience, and operational efficiency. Expert in transforming unstructured data into operational workflows using complex rule engines, event-driven architectures, and rigorous testing.",
     "spec": "Specialization",
-    "specDesc": "Autonomous agents, Big Data, and Cloud Orchestration.",
+    "specDesc": "Autonomous AI Agents, Real-Time Architectures (WebSockets), Big Data, Cloud & Automated Testing.",
     "location": "Miami, FL",
     "printBtn": "Print / Download CV"
   },
   "experience": {
     "title": "Work Experience",
-    "role": "Independent Software Engineer",
+    "role": "Senior Software Engineer / Solutions Architect",
     "period": "2012 – Present",
-    "summary": "Development of customized technical solutions focused on workflow optimization and intelligent automation.",
+    "summary": "Technical leadership in designing, developing, and deploying end-to-end solutions, mission-critical platforms, and intelligent automation.",
     "items": [
       {
-        "title": "AI Agent Orchestration",
-        "desc": "Designing autonomous workflows integrating LLMs (Gemini) with industrial APIs for data-driven decision making."
+        "title": "AI Agent Orchestration & Multimodal Vision",
+        "desc": "Designing autonomous workflows integrating LLMs (Google Gemini Pro/Vision) with industrial APIs, processing unstructured documents (PDFs, Excel), and automating alerts via WhatsApp and Gmail."
       },
       {
-        "title": "Mission-Critical Systems",
-        "desc": "Development of logic validation engines for industrial processes and financial platforms (ICO/KYC) with high availability."
+        "title": "Mission-Critical Systems & Real-Time",
+        "desc": "Development of real-time combat engines with WebSockets (Socket.io) in NestJS, multi-layer logic validation for industrial production, and secure financial platforms (ICO/KYC)."
       },
       {
-        "title": "Data Architectures",
-        "desc": "Modeling scalable relational and non-relational databases, optimized for complex queries and real-time auditing."
+        "title": "Data Architectures & Performance",
+        "desc": "Modeling relational and NoSQL databases (MongoDB 7 with aggregation pipelines, PostgreSQL, MySQL) using modern ORMs including Prisma 6 and TypeORM."
       },
       {
-        "title": "Full-Cycle Engineering",
-        "desc": "Technical leadership across the software lifecycle, from conceptualization to deployment automation (CI/CD)."
+        "title": "Full-Cycle Engineering, Testing & CI/CD",
+        "desc": "Full software engineering lifecycle with exhaustive testing (Vitest, Jest, Playwright E2E, Supertest), Docker containerization, and automated continuous delivery with GitHub Actions."
       }
     ]
   },
   "projects": {
     "title": "Projects & Innovation",
     "evolutionTitle": "Portfolio Technological Evolution",
-    "evolutionDesc1": "This portfolio reflects my mastery in Full-Stack development and Artificial Intelligence integration.",
-    "evolutionDesc2": "I use React 19 with Vite for ultra-fast interfaces, complemented by Node.js and NestJS on the backend for robust and scalable business logic.",
-    "evolutionDesc3": "I've integrated Google Gemini AI for complex data processing automation and WhatsApp Meta API for real-time notifications.",
+    "evolutionDesc1": "This portfolio reflects my end-to-end mastery in Full-Stack engineering, reactive real-time architectures, and applied Artificial Intelligence.",
+    "evolutionDesc2": "I implement React 19 and React 18 with Vite for high-performance interfaces, complemented by NestJS 11, Node.js (Express 5), Symfony 7, and Laravel 12 on the backend.",
+    "evolutionDesc3": "I've integrated Google Gemini Multimodal Vision for industrial automation, WebSockets (Socket.io) for bidirectional real-time communication, WhatsApp Meta API, and testing suites with Vitest and Playwright.",
     "newImplementations": "New Implementations",
     "items": [
       {
-        "title": "Tuuci Agent: Industrial AI Automation",
-        "description": "Enterprise-grade intelligent industrial orchestration ecosystem. Implements an AI-powered vision and extraction engine to transform complex PDF orders into operational data with 100% precision. Features a 'Multi-layer Logic Validation' system and real-time notifications via Official WhatsApp.",
-        "tech": "Node.js, Google Gemini Pro, Meta WhatsApp Cloud API, Gmail API, MongoDB, React 19, Framer Motion"
+        "title": "TUUCI Operations Platform: AI & Industrial Management",
+        "description": "End-to-end industrial orchestration platform. Integrates an AI agent with Google Gemini Vision for automated PDF parsing, a multi-layer business rules engine for real-time inventory and order validation, BIN/WIP/Aisle stock tracking, Carousel and Base modules, printable movement manifests, and automated notifications via Meta WhatsApp Cloud API and Gmail API.",
+        "tech": "Node.js 22, Express 5, Google Gemini Vision, MongoDB 7, Meta WhatsApp API, Gmail API, React 18, Tailwind CSS, Recharts, Vitest, Playwright, Docker"
       },
       {
-        "title": "Tokenization & Crowdfunding Platform",
-        "description": "High-availability financial infrastructure for token presales. Designed under 'Security-First' principles with schema validation using Zod and complex state management. Includes an automated KYC flow with encrypted storage.",
-        "tech": "Express, Prisma ORM, PostgreSQL, Zod, TanStack Query, Zustand, JWT"
+        "title": "ChronoWar: Card Combat Arena (Real-Time WebSockets)",
+        "description": "Tactical strategy game featuring a reactive Match-3 combat engine and real-time multiplayer via WebSockets (Socket.io). 8×8 board with 4 races, dynamic cascade combo multipliers, race-weighted AI opponent, JSON-driven skill trees, poison/shield/heal mechanics, and a modular NestJS backend architecture with TypeORM and MySQL/PostgreSQL.",
+        "tech": "React 19, TypeScript, NestJS 11, Socket.io, TypeORM, MySQL, PostgreSQL, Zustand, Framer Motion, Styled Components, Vite"
       },
       {
-        "title": "ChronoWar: Card Combat Arena",
-        "description": "Tactical strategy game featuring a full Match-3 combat engine: 8×8 board with 4 races, cascade and combo system with dynamic multipliers, AI opponent with race-weighted move evaluation, dynamic hero skill system loaded from JSON data, poison/shield/healing mechanics, and modular architecture with combat logic separated into reusable utility modules.",
-        "tech": "React 19, TypeScript, Styled Components, Vite, Node.js, NestJS, TypeORM, MySQL, Supabase, Framer Motion"
+        "title": "Tokenization & Crowdfunding Platform (KYC / ICO)",
+        "description": "High-availability financial infrastructure for token presales and investor onboarding. Engineered with a 'Security-First' paradigm: strict schema validation with Zod, asynchronous state management via TanStack Query v5 and Zustand, JWT authentication with rate-limiting, and an automated KYC verification flow with encrypted document storage.",
+        "tech": "Express, TypeScript, Prisma ORM 6, PostgreSQL, Zod, TanStack Query v5, Zustand, React, Tailwind CSS"
       },
       {
-        "title": "Trading Algorithms (MT4 – MQL4)",
-        "description": "Institutional-level quantitative trading systems. Implements hedging, dynamic spread monitoring, advanced risk management (target profit, trailing stop, ticket mapping), and evaluates multiple indicators (EMA, MACD, RSI, Ichimoku, Bollinger, ZigZag) with AI-driven signal generation. Designed for autonomous operation in high-volatility markets with minimal latency.",
-        "tech": "MQL4, C++, MetaTrader 4, Advanced Risk Management, Multi-Indicator Analysis"
+        "title": "Quantitative Trading Algorithms (MT4 – MQL4)",
+        "description": "Institutional-grade automated quantitative trading systems. Implements dynamic hedging, adaptive spread monitoring, strict equity protection, ticket mapping for optimized order execution, and dynamic trailing stops. Integrates multi-timeframe technical analysis (EMA, MACD, RSI, Ichimoku, Bollinger, ZigZag) for low-latency market execution.",
+        "tech": "MQL4, MetaTrader 4, Quantitative Analysis, Risk Management Engine, Multi-Indicator Analysis"
       },
       {
-        "title": "AEI Fundición: Industrial Production Monitoring",
-        "description": "Industrial real-time monitoring system for casting and mixing tracking. Manages production phases ('trompos') by calculating casting volumes, running duration, and efficiency metrics. Includes a REST API secured via JWT (LexikJWT) for web/mobile client interoperability, and an automated email alert service for production anomalies.",
-        "tech": "Symfony 5.3, PHP, JWT Auth, KnpPaginator, Doctrine ORM, Mailer, PostgreSQL"
+        "title": "AEI Fundición: Industrial Monitoring (Symfony 7 & Laravel 12)",
+        "description": "Industrial real-time monitoring and traceability system for casting and mixing workflows. Developed in two complete and identical implementations (Symfony 7 and Laravel 12) showcasing dual-framework mastery. Monitors production phases calculating casting volumes, operational durations, and efficiencies with reactive Alpine.js and Tailwind CSS interfaces.",
+        "tech": "Symfony 7.4 / Laravel 12, PHP 8+, Tailwind CSS, Alpine.js, Doctrine / Eloquent ORM, SQLite"
       },
       {
         "title": "AEI Sislog: Logistics & Warehouse Control",
         "description": "Enterprise platform for merchandise entry control and logistics planning ('SISLOG'). Integrates single sign-on via corporate LDAP. Automates data import from large Excel spreadsheets (PhpSpreadsheet), managing import/local invoices, packing lists, BL (Bill of Lading) numbers, and receiving logs.",
-        "tech": "Symfony 5.2, PHP, LDAP, PhpSpreadsheet, KnpPaginator, Doctrine ORM, MySQL"
+        "tech": "Symfony 5.2, PHP, LDAP SSO, PhpSpreadsheet, KnpPaginator, Doctrine ORM, MySQL"
       }
     ]
   },
   "skills": {
     "title": "Technical Skills",
-    "backend": "Backend Architecture",
-    "frontend": "Frontend Development",
-    "devops": "Infrastructure & DevOps",
-    "ai": "AI & Automation"
+    "backend": "Backend & Real-Time Architecture",
+    "frontend": "Frontend Development & Visualization",
+    "devops": "Infrastructure, DevOps & Testing",
+    "ai": "AI, Vision & Automation"
   },
   "education": {
     "title": "Education",
@@ -93,11 +93,11 @@
     "spanish": "Spanish",
     "native": "Native",
     "english": "English",
-    "basic": "Basic / Technical"
+    "basic": "Technical / Professional"
   },
   "contact": {
     "title": "Let's Talk",
-    "desc": "I am always open to discussing new projects, creative ideas, or opportunities to be part of your visions.",
+    "desc": "I am always open to discussing new projects, technical challenges, or high-impact collaboration opportunities.",
     "emailBtn": "Send Email"
   },
   "footer": {

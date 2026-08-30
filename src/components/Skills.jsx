@@ -5,8 +5,8 @@ import {
     Brain, 
     Server, 
     Monitor, 
-    Cloud, 
-    Wrench,
+    Database, 
+    Cpu,
     Layers
 } from "lucide-react";
 
@@ -18,32 +18,32 @@ export default function Skills() {
         { 
             icon: <Code2 className="text-sky-400" />, 
             title: { es: "Lenguajes & Core", en: "Languages & Core" }, 
-            items: ["JavaScript (ES15+)", "TypeScript", "Python", "MQL4", "PHP", "HTML5/CSS3"] 
+            items: ["TypeScript 5+", "JavaScript (ES2024+)", "Python", "MQL4 / C++", "PHP 8+", "SQL"] 
         },
         { 
             icon: <Brain className="text-emerald-400" />, 
-            title: { es: "IA & Automatización", en: "AI & Automation" }, 
-            items: ["AI Orchestration", "Google Gemini Pro", "Autonomous Agents", "LLM Fine-tuning", "AI Logic Validation"] 
+            title: { es: "IA, Visión & Automatización", en: "AI, Vision & Automation" }, 
+            items: ["Google Gemini Vision", "Autonomous AI Agents", "PDF Parsing & OCR", "Meta WhatsApp API", "Gmail API", "Reglas Lógicas Multicapa"] 
         },
         { 
             icon: <Server className="text-indigo-400" />, 
-            title: { es: "Arquitectura Backend", en: "Backend Architecture" }, 
-            items: ["Node.js (NestJS/Express)", "Symfony", "Laravel", "Prisma ORM", "TypeORM", "PostgreSQL", "Supabase", "MongoDB Atlas"] 
+            title: { es: "Backend & Real-Time", en: "Backend & Real-Time" }, 
+            items: ["NestJS 11", "Node.js (Express 5)", "WebSockets (Socket.io)", "Symfony 7.4", "Laravel 12", "JWT & Helmet Security"] 
+        },
+        { 
+            icon: <Database className="text-amber-400" />, 
+            title: { es: "Bases de Datos & ORMs", en: "Databases & ORMs" }, 
+            items: ["MongoDB 7 (Aggregation)", "PostgreSQL", "MySQL", "Prisma ORM 6", "TypeORM", "Supabase"] 
         },
         { 
             icon: <Monitor className="text-pink-400" />, 
-            title: { es: "Frontend de Altas Prestaciones", en: "High Performance Frontend" }, 
-            items: ["React 19", "TanStack Query v5", "Zustand", "Zod", "Styled Components", "Tailwind CSS"] 
+            title: { es: "Frontend & Visualización", en: "Frontend & Visualization" }, 
+            items: ["React 19 / 18", "TanStack Query v5", "Zustand v5", "Zod", "Tailwind CSS", "Framer Motion", "Recharts", "Lightweight Charts"] 
         },
         { 
-            icon: <Cloud className="text-sky-500" />, 
-            title: { es: "Cloud & DevOps", en: "Cloud & DevOps" }, 
-            items: ["GitHub Actions (CI/CD)", "Vercel", "Docker", "Supabase BaaS", "Meta WhatsApp API", "Gmail API"] 
-        },
-        { 
-            icon: <Wrench className="text-amber-400" />, 
-            title: { es: "Herramientas de Ingeniería", en: "Engineering Tools" }, 
-            items: ["Git", "RxJS", "Postman", "JWT Security", "Rate Limiting", "Helmet Security"] 
+            icon: <Cpu className="text-teal-400" />, 
+            title: { es: "Testing, DevOps & Tooling", en: "Testing, DevOps & Tooling" }, 
+            items: ["Vitest", "Playwright (E2E)", "Docker & Compose", "GitHub Actions (CI/CD)", "Jest & Supertest", "Git", "PM2"] 
         }
     ];
 
@@ -100,4 +100,3 @@ export default function Skills() {
         </section>
     );
 }
-

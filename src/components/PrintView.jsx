@@ -1,12 +1,12 @@
 import { useLanguage } from '../context/LanguageContext';
 
 const skillGroups = [
-    { title: { es: 'Lenguajes & Core', en: 'Languages & Core' }, items: ['JavaScript (ES15+)', 'TypeScript', 'Python', 'MQL4', 'PHP', 'HTML5/CSS3'] },
-    { title: { es: 'IA & Automatización', en: 'AI & Automation' }, items: ['AI Orchestration', 'Google Gemini Pro', 'Autonomous Agents', 'LLM Fine-tuning', 'AI Logic Validation'] },
-    { title: { es: 'Arquitectura Backend', en: 'Backend Architecture' }, items: ['Node.js (NestJS/Express)', 'Symfony', 'Laravel', 'Prisma ORM', 'TypeORM', 'PostgreSQL', 'MongoDB Atlas', 'Supabase'] },
-    { title: { es: 'Frontend', en: 'Frontend' }, items: ['React 19', 'TanStack Query v5', 'Zustand', 'Zod', 'Styled Components', 'Tailwind CSS'] },
-    { title: { es: 'Cloud & DevOps', en: 'Cloud & DevOps' }, items: ['GitHub Actions (CI/CD)', 'Docker', 'Vercel', 'Meta WhatsApp API', 'Gmail API'] },
-    { title: { es: 'Herramientas', en: 'Tools' }, items: ['Git', 'RxJS', 'Postman', 'JWT Security', 'Rate Limiting', 'Helmet Security'] },
+    { title: { es: 'Lenguajes & Core', en: 'Languages & Core' }, items: ['TypeScript 5+', 'JavaScript (ES2024+)', 'Python', 'MQL4 / C++', 'PHP 8+', 'SQL'] },
+    { title: { es: 'IA, Visión & Automatización', en: 'AI, Vision & Automation' }, items: ['Google Gemini Vision', 'Autonomous AI Agents', 'PDF Parsing & OCR', 'Meta WhatsApp API', 'Gmail API', 'Reglas Lógicas Multicapa'] },
+    { title: { es: 'Backend & Real-Time', en: 'Backend & Real-Time' }, items: ['NestJS 11', 'Node.js (Express 5)', 'WebSockets (Socket.io)', 'Symfony 7.4', 'Laravel 12', 'JWT & Security'] },
+    { title: { es: 'Bases de Datos & ORMs', en: 'Databases & ORMs' }, items: ['MongoDB 7 (Aggregation)', 'PostgreSQL', 'MySQL', 'Prisma ORM 6', 'TypeORM', 'Supabase'] },
+    { title: { es: 'Frontend & Visualización', en: 'Frontend & Visualization' }, items: ['React 19 / 18', 'TanStack Query v5', 'Zustand v5', 'Zod', 'Tailwind CSS', 'Framer Motion', 'Recharts'] },
+    { title: { es: 'Testing & DevOps', en: 'Testing & DevOps' }, items: ['Vitest', 'Playwright (E2E)', 'Docker & Compose', 'GitHub Actions (CI/CD)', 'Jest', 'Supertest', 'Git'] },
 ];
 
 export default function PrintView() {

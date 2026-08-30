@@ -1,19 +1,19 @@
 import { useLanguage } from "../context/LanguageContext";
 import { motion } from "framer-motion";
 import { 
-    ExternalLink, 
     Code2, 
     Rocket, 
-    CheckCircle2,
     Bot,
     Coins,
     Swords,
     TrendingUp,
-    Layout
+    Layout,
+    Factory,
+    Boxes
 } from "lucide-react";
 import Carousel from "./Carousel";
 
-// Keep images mapping if needed
+// Keep images mapping
 const projectImages = [
     "/projects-showcase/gmail-pdf-agent.png",
     "/projects-showcase/ico-platform.png",
@@ -27,22 +27,32 @@ export default function Projects() {
     const { t: dictionary } = useLanguage();
     const t = dictionary.projects;
 
-    // Mapeo de iconos para cada proyecto
-    const projectIcons = {
-        "Tuuci Agent: Automatización Industrial + IA": <Bot className="w-5 h-5 text-sky-400" />,
-        "Plataforma de Tokenización & Crowdfunding": <Coins className="w-5 h-5 text-amber-400" />,
-        "ChronoWar: Card Combat Arena": <Swords className="w-5 h-5 text-rose-400" />,
-        "Algoritmos de Trading (MT4 – MQL4)": <TrendingUp className="w-5 h-5 text-emerald-400" />,
-        "Tuuci Agent: Industrial Automation + AI": <Bot className="w-5 h-5 text-sky-400" />,
-        "Tokenization & Crowdfunding Platform": <Coins className="w-5 h-5 text-amber-400" />,
-        "Trading Algorithms (MT4 – MQL4)": <TrendingUp className="w-5 h-5 text-emerald-400" />
+    // Obtener icono dinámicamente según el título o índice del proyecto
+    const getProjectIcon = (title, index) => {
+        const lower = title.toLowerCase();
+        if (lower.includes("tuuci") || lower.includes("agent") || lower.includes("ia")) return <Bot className="w-5 h-5 text-sky-400" />;
+        if (lower.includes("chronowar") || lower.includes("combat") || lower.includes("arena")) return <Swords className="w-5 h-5 text-rose-400" />;
+        if (lower.includes("token") || lower.includes("crowdfunding") || lower.includes("kyc") || lower.includes("ico")) return <Coins className="w-5 h-5 text-amber-400" />;
+        if (lower.includes("trading") || lower.includes("mql4") || lower.includes("quant")) return <TrendingUp className="w-5 h-5 text-emerald-400" />;
+        if (lower.includes("fundici") || lower.includes("casting") || lower.includes("industrial monitoring")) return <Factory className="w-5 h-5 text-orange-400" />;
+        if (lower.includes("sislog") || lower.includes("logística") || lower.includes("logistics")) return <Boxes className="w-5 h-5 text-cyan-400" />;
+        
+        const fallbackIcons = [
+            <Bot key={0} className="w-5 h-5 text-sky-400" />,
+            <Swords key={1} className="w-5 h-5 text-rose-400" />,
+            <Coins key={2} className="w-5 h-5 text-amber-400" />,
+            <TrendingUp key={3} className="w-5 h-5 text-emerald-400" />,
+            <Factory key={4} className="w-5 h-5 text-orange-400" />,
+            <Boxes key={5} className="w-5 h-5 text-cyan-400" />
+        ];
+        return fallbackIcons[index % fallbackIcons.length] || <Code2 className="w-5 h-5" />;
     };
 
     const containerVariants = {
         hidden: { opacity: 0 },
         visible: {
             opacity: 1,
-            transition: { staggerChildren: 0.2 }
+            transition: { staggerChildren: 0.15 }
         }
     };
 
@@ -102,7 +112,7 @@ export default function Projects() {
                     >
                         <div className="card-header-main">
                             <div className="card-icon-wrapper">
-                                {projectIcons[p.title] || <Code2 className="w-5 h-5" />}
+                                {getProjectIcon(p.title, i)}
                             </div>
                             <h4>{p.title}</h4>
                         </div>
