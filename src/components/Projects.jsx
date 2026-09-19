@@ -9,11 +9,13 @@ import {
     TrendingUp,
     Layout,
     Factory,
-    Boxes
+    Boxes,
+    ScanBarcode,
+    ClipboardCheck
 } from "lucide-react";
 import Carousel from "./Carousel";
 
-// Keep images mapping
+// Keep images mapping with fallback to showcase
 const projectImages = [
     "/projects-showcase/gmail-pdf-agent.png",
     "/projects-showcase/ico-platform.png",
@@ -30,6 +32,8 @@ export default function Projects() {
     // Obtener icono dinámicamente según el título o índice del proyecto
     const getProjectIcon = (title, index) => {
         const lower = title.toLowerCase();
+        if (lower.includes("planner") || lower.includes("trazabilidad") || lower.includes("traceability")) return <ScanBarcode className="w-5 h-5 text-emerald-400" />;
+        if (lower.includes("inspection") || lower.includes("inspección") || lower.includes("aql")) return <ClipboardCheck className="w-5 h-5 text-purple-400" />;
         if (lower.includes("tuuci") || lower.includes("agent") || lower.includes("ia")) return <Bot className="w-5 h-5 text-sky-400" />;
         if (lower.includes("chronowar") || lower.includes("combat") || lower.includes("arena")) return <Swords className="w-5 h-5 text-rose-400" />;
         if (lower.includes("token") || lower.includes("crowdfunding") || lower.includes("kyc") || lower.includes("ico")) return <Coins className="w-5 h-5 text-amber-400" />;
@@ -38,12 +42,14 @@ export default function Projects() {
         if (lower.includes("sislog") || lower.includes("logística") || lower.includes("logistics")) return <Boxes className="w-5 h-5 text-cyan-400" />;
         
         const fallbackIcons = [
-            <Bot key={0} className="w-5 h-5 text-sky-400" />,
-            <Swords key={1} className="w-5 h-5 text-rose-400" />,
-            <Coins key={2} className="w-5 h-5 text-amber-400" />,
-            <TrendingUp key={3} className="w-5 h-5 text-emerald-400" />,
-            <Factory key={4} className="w-5 h-5 text-orange-400" />,
-            <Boxes key={5} className="w-5 h-5 text-cyan-400" />
+            <ScanBarcode key={0} className="w-5 h-5 text-emerald-400" />,
+            <Bot key={1} className="w-5 h-5 text-sky-400" />,
+            <ClipboardCheck key={2} className="w-5 h-5 text-purple-400" />,
+            <Swords key={3} className="w-5 h-5 text-rose-400" />,
+            <Coins key={4} className="w-5 h-5 text-amber-400" />,
+            <TrendingUp key={5} className="w-5 h-5 text-emerald-400" />,
+            <Factory key={6} className="w-5 h-5 text-orange-400" />,
+            <Boxes key={7} className="w-5 h-5 text-cyan-400" />
         ];
         return fallbackIcons[index % fallbackIcons.length] || <Code2 className="w-5 h-5" />;
     };

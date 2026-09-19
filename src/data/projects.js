@@ -1,6 +1,18 @@
 export const projects = [
     {
         es: {
+            title: "TUUCI Production Planner: Trazabilidad Industrial & IoT",
+            description: "Sistema integral de trazabilidad y control de producción para manufactura de parasoles de alta gama. Combina ingestión asistida por cámara cenital USB (IPEVO V4K-PRO) con OCR en estación de corte, generación de rutas dinámicas por línea de producto, etiquetado QR/Code128, y orquestación de piso mediante escáneres inalámbricos Wi-Fi con pantallas OLED (modo LOTE e INDIVIDUAL). Impulsado por una máquina de estados finita (FSM) gobernada por datos y dashboard industrial en tiempo real con Socket.io y Microsoft Entra ID SSO."
+        },
+        en: {
+            title: "TUUCI Production Planner: Industrial Traceability & IoT",
+            description: "Comprehensive manufacturing execution and traceability platform for luxury parasol production. Features overhead USB camera (IPEVO V4K-PRO) ingestion with OCR at the cutting station, dynamic line routing, QR/Code128 barcode generation, and shop-floor execution via custom Wi-Fi scanners with OLED displays (supporting BATCH and PIECE modes). Powered by a data-driven finite state machine (FSM), real-time industrial KPI dashboard via Socket.io, and Microsoft Entra ID SSO."
+        },
+        tech: "Node.js, Express 5, React 19, TypeScript, Socket.io, SQLite (WAL) / PostgreSQL, Microsoft Entra ID SSO, Tailwind CSS, IoT Wi-Fi Scanners, Vitest",
+        image: "/projects-showcase/tuuci-planner.png"
+    },
+    {
+        es: {
             title: "TUUCI Operations Platform: IA & Gestión Industrial",
             description: "Plataforma integral de orquestación industrial. Combina un agente inteligente con Google Gemini Vision para extracción automatizada de PDFs complejos, un motor de reglas multicapa para validación de inventario y pedidos en tiempo real, control de stock por BIN/WIP/Pasillo, módulos de Carruseles y Bases, diseño de impresión de movimientos y notificaciones automáticas vía Meta WhatsApp Cloud API y Gmail API."
         },
@@ -10,6 +22,18 @@ export const projects = [
         },
         tech: "Node.js 22, Express 5, Google Gemini Vision, MongoDB 7, Meta WhatsApp API, Gmail API, React 18, Tailwind CSS, Recharts, Vitest, Playwright, Docker",
         image: "/projects-showcase/gmail-pdf-agent.png"
+    },
+    {
+        es: {
+            title: "TUUCI Canopy Inspection: Control de Calidad AQL con IA",
+            description: "Sistema de control de calidad de piso de planta para inspección unitaria de lonas de parasoles. Control de defectos con árbol de causas, muestreo estadístico AQL (Acceptable Quality Limit), disposición final y escaneo inteligente de hojas de ruta de producción asistido por IA generativa multimodal (Claude Opus vía OpenRouter). Arquitectura full-stack en Next.js 16 con autenticación empresarial Entra ID y PostgreSQL 17 vía Prisma 7."
+        },
+        en: {
+            title: "TUUCI Canopy Inspection: AQL Quality Control with AI",
+            description: "Shop-floor quality assurance system for individual canopy manufacturing inspection. Features hierarchical defect tracking, AQL (Acceptable Quality Limit) sampling, disposition workflows, and AI-assisted production sheet scanning using multimodal generative AI (Claude Opus via OpenRouter). Engineered with Next.js 16, enterprise Microsoft Entra ID SSO, and PostgreSQL 17 with Prisma 7."
+        },
+        tech: "Next.js 16, React 19, TypeScript 5.9, OpenRouter (Claude Opus), Prisma 7, PostgreSQL 17, Tailwind 4, Auth.js v5 (Entra ID), Docker",
+        image: "/projects-showcase/canopy-inspection.png"
     },
     {
         es: {

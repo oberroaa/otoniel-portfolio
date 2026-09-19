@@ -5,9 +5,9 @@
     "roles": ["Computer Engineer", "Full-Stack Engineer", "AI & Backend Architect"],
     "description": "Computer Engineer with over 12 years of experience. Specialized in designing scalable architectures, industrial process automation via multimodal AI, autonomous agent development, and high-availability real-time systems.",
     "profileTitle": "Professional Profile",
-    "profileDesc": "My primary focus is robust business logic, system resilience, and operational efficiency. Expert in transforming unstructured data into operational workflows using complex rule engines, event-driven architectures, and rigorous testing.",
+    "profileDesc": "My primary focus is robust business logic, system resilience, and operational efficiency. Expert in transforming unstructured data into operational workflows using complex rule engines, event-driven architectures, finite state machines (FSM), and rigorous testing.",
     "spec": "Specialization",
-    "specDesc": "Autonomous AI Agents, Real-Time Architectures (WebSockets), Big Data, Cloud & Automated Testing.",
+    "specDesc": "Autonomous AI Agents, Real-Time Architectures (WebSockets), Industrial Traceability & IoT Systems, Cloud & Automated Testing.",
     "location": "Miami, FL",
     "printBtn": "Print / Download CV"
   },
@@ -15,38 +15,52 @@
     "title": "Work Experience",
     "role": "Senior Software Engineer / Solutions Architect",
     "period": "2012 – Present",
-    "summary": "Technical leadership in designing, developing, and deploying end-to-end solutions, mission-critical platforms, and intelligent automation.",
+    "summary": "Technical leadership in designing, developing, and deploying end-to-end solutions, mission-critical platforms, intelligent automation, and shop-floor manufacturing traceability.",
     "items": [
       {
+        "title": "Industrial Traceability, FSM & IoT Devices",
+        "desc": "Shop-floor manufacturing architecture for precision engineering (TUUCI): overhead camera OCR ingestion, floor Wi-Fi scanner orchestration with OLED feedback, data-driven finite state machines (FSM), and real-time KPI dashboards via WebSockets."
+      },
+      {
         "title": "AI Agent Orchestration & Multimodal Vision",
-        "desc": "Designing autonomous workflows integrating LLMs (Google Gemini Pro/Vision) with industrial APIs, processing unstructured documents (PDFs, Excel), and automating alerts via WhatsApp and Gmail."
+        "desc": "Designing autonomous workflows integrating LLMs (Google Gemini Vision, Claude Opus via OpenRouter) with industrial APIs, complex document processing (PDFs, Excel), and AI-assisted quality control (AQL)."
       },
       {
         "title": "Mission-Critical Systems & Real-Time",
-        "desc": "Development of real-time combat engines with WebSockets (Socket.io) in NestJS, multi-layer logic validation for industrial production, and secure financial platforms (ICO/KYC)."
+        "desc": "Development of real-time synchronization and combat engines with WebSockets (Socket.io) in NestJS/Node.js, enterprise Microsoft Entra ID (SSO) authentication, and secure financial platforms (ICO/KYC)."
       },
       {
         "title": "Data Architectures & Performance",
-        "desc": "Modeling relational and NoSQL databases (MongoDB 7 with aggregation pipelines, PostgreSQL, MySQL) using modern ORMs including Prisma 6 and TypeORM."
+        "desc": "Modeling relational and NoSQL databases (PostgreSQL 17, high-concurrency SQLite WAL, MongoDB 7 with aggregation pipelines, MySQL) using modern ORMs including Prisma 7 and TypeORM."
       },
       {
         "title": "Full-Cycle Engineering, Testing & CI/CD",
-        "desc": "Full software engineering lifecycle with exhaustive testing (Vitest, Jest, Playwright E2E, Supertest), Docker containerization, and automated continuous delivery with GitHub Actions."
+        "desc": "Full software engineering lifecycle with exhaustive testing (Vitest, Jest, Playwright E2E, Supertest, concurrency test suites), Docker containerization, and automated continuous delivery with GitHub Actions."
       }
     ]
   },
   "projects": {
     "title": "Projects & Innovation",
     "evolutionTitle": "Portfolio Technological Evolution",
-    "evolutionDesc1": "This portfolio reflects my end-to-end mastery in Full-Stack engineering, reactive real-time architectures, and applied Artificial Intelligence.",
-    "evolutionDesc2": "I implement React 19 and React 18 with Vite for high-performance interfaces, complemented by NestJS 11, Node.js (Express 5), Symfony 7, and Laravel 12 on the backend.",
-    "evolutionDesc3": "I've integrated Google Gemini Multimodal Vision for industrial automation, WebSockets (Socket.io) for bidirectional real-time communication, WhatsApp Meta API, and testing suites with Vitest and Playwright.",
+    "evolutionDesc1": "This portfolio reflects my end-to-end mastery in Full-Stack engineering, reactive real-time architectures, industrial traceability, and applied Artificial Intelligence.",
+    "evolutionDesc2": "I implement Next.js 16, React 19, and React 18 with Vite for high-performance interfaces, complemented by NestJS 11, Node.js (Express 5), Symfony 7, and Laravel 12 on the backend.",
+    "evolutionDesc3": "I've integrated Google Gemini Multimodal Vision, Claude Opus via OpenRouter, IoT wireless scanners with OLED displays, WebSockets (Socket.io) for bidirectional communication, Microsoft Entra ID SSO, and testing suites with Vitest and Playwright.",
     "newImplementations": "New Implementations",
     "items": [
+      {
+        "title": "TUUCI Production Planner: Industrial Traceability & IoT",
+        "description": "Comprehensive manufacturing execution and traceability platform for luxury parasol production. Features overhead USB camera (IPEVO V4K-PRO) ingestion with OCR at the cutting station, dynamic line routing, QR/Code128 barcode generation, and shop-floor execution via custom Wi-Fi scanners with OLED displays (supporting BATCH and PIECE modes). Powered by a data-driven finite state machine (FSM), real-time industrial KPI dashboard via Socket.io, and Microsoft Entra ID SSO.",
+        "tech": "Node.js, Express 5, React 19, TypeScript, Socket.io, SQLite (WAL) / PostgreSQL, Microsoft Entra ID SSO, Tailwind CSS, IoT Wi-Fi Scanners, Vitest"
+      },
       {
         "title": "TUUCI Operations Platform: AI & Industrial Management",
         "description": "End-to-end industrial orchestration platform. Integrates an AI agent with Google Gemini Vision for automated PDF parsing, a multi-layer business rules engine for real-time inventory and order validation, BIN/WIP/Aisle stock tracking, Carousel and Base modules, printable movement manifests, and automated notifications via Meta WhatsApp Cloud API and Gmail API.",
         "tech": "Node.js 22, Express 5, Google Gemini Vision, MongoDB 7, Meta WhatsApp API, Gmail API, React 18, Tailwind CSS, Recharts, Vitest, Playwright, Docker"
+      },
+      {
+        "title": "TUUCI Canopy Inspection: AQL Quality Control with AI",
+        "description": "Shop-floor quality assurance system for individual canopy manufacturing inspection. Features hierarchical defect tracking, AQL (Acceptable Quality Limit) sampling, disposition workflows, and AI-assisted production sheet scanning using multimodal generative AI (Claude Opus via OpenRouter). Engineered with Next.js 16, enterprise Microsoft Entra ID SSO, and PostgreSQL 17 with Prisma 7.",
+        "tech": "Next.js 16, React 19, TypeScript 5.9, OpenRouter (Claude Opus), Prisma 7, PostgreSQL 17, Tailwind 4, Auth.js v5 (Entra ID), Docker"
       },
       {
         "title": "ChronoWar: Card Combat Arena (Real-Time WebSockets)",
@@ -80,7 +94,7 @@
     "backend": "Backend & Real-Time Architecture",
     "frontend": "Frontend Development & Visualization",
     "devops": "Infrastructure, DevOps & Testing",
-    "ai": "AI, Vision & Automation"
+    "ai": "AI, Vision & Industrial Automation"
   },
   "education": {
     "title": "Education",

@@ -5,9 +5,9 @@
     "roles": ["Ingeniero Informático", "Full-Stack Engineer", "AI & Backend Architect"],
     "description": "Ingeniero Informático con más de 12 años de experiencia. Especializado en el diseño de arquitecturas escalables, automatización de procesos industriales mediante IA multimodal, desarrollo de agentes autónomos y sistemas en tiempo real de alta disponibilidad.",
     "profileTitle": "Perfil Profesional",
-    "profileDesc": "Mi enfoque principal es la lógica de negocio robusta, la resiliencia del sistema y la eficiencia operativa. Experto en transformar datos no estructurados en flujos operativos mediante motores de reglas complejos, arquitecturas event-driven y testing riguroso.",
+    "profileDesc": "Mi enfoque principal es la lógica de negocio robusta, la resiliencia del sistema y la eficiencia operativa. Experto en transformar datos no estructurados en flujos operativos mediante motores de reglas complejos, arquitecturas event-driven, máquinas de estados finitas y testing riguroso.",
     "spec": "Especialización",
-    "specDesc": "Agentes Autónomos de IA, Arquitecturas Real-Time (WebSockets), Big Data, Cloud & Testing Automatizado.",
+    "specDesc": "Agentes Autónomos de IA, Arquitecturas Real-Time (WebSockets), Sistemas de Trazabilidad Industrial & IoT, Cloud & Testing Automatizado.",
     "location": "Miami, FL",
     "printBtn": "Imprimir / Descargar CV"
   },
@@ -15,38 +15,52 @@
     "title": "Experiencia Laboral",
     "role": "Ingeniero de Software Senior / Arquitecto de Soluciones",
     "period": "2012 – Presente",
-    "summary": "Liderazgo técnico en el diseño, desarrollo y despliegue de soluciones integrales, plataformas de misión crítica y automatización inteligente.",
+    "summary": "Liderazgo técnico en el diseño, desarrollo y despliegue de soluciones integrales, plataformas de misión crítica, automatización inteligente y trazabilidad de piso de planta.",
     "items": [
       {
+        "title": "Trazabilidad Industrial, FSM & Dispositivos IoT",
+        "desc": "Arquitectura de sistemas de planta para manufactura de precisión (TUUCI): ingestión asistida por visión/OCR cenital, orquestación de escáneres Wi-Fi con pantallas OLED, máquinas de estado finitas data-driven y dashboards de KPIs en tiempo real con WebSockets."
+      },
+      {
         "title": "Orquestación de Agentes IA & Visión Multimodal",
-        "desc": "Diseño de flujos autónomos integrando LLMs (Google Gemini Pro/Vision) con APIs industriales, procesando documentos no estructurados (PDFs, Excel) y automatizando alertas vía WhatsApp y Gmail."
+        "desc": "Diseño de flujos autónomos integrando LLMs (Google Gemini Vision, Claude Opus vía OpenRouter) con APIs industriales, procesamiento de documentos complejos (PDFs, Excel) y control de calidad asistido (AQL)."
       },
       {
         "title": "Sistemas de Misión Crítica & Real-Time",
-        "desc": "Desarrollo de motores de combate en tiempo real con WebSockets (Socket.io) en NestJS, validación lógica multicapa para producción industrial y plataformas financieras seguras (ICO/KYC)."
+        "desc": "Desarrollo de motores de sincronización y combate en tiempo real con WebSockets (Socket.io) en NestJS/Node.js, autenticación empresarial Microsoft Entra ID (SSO) y plataformas financieras seguras (ICO/KYC)."
       },
       {
         "title": "Arquitecturas de Datos & Rendimiento",
-        "desc": "Modelado de bases de datos relacionales y NoSQL (MongoDB 7 con pipelines de agregación, PostgreSQL, MySQL) utilizando ORMs avanzados como Prisma 6 y TypeORM."
+        "desc": "Modelado de bases de datos relacionales y NoSQL (PostgreSQL 17, SQLite WAL de alta concurrencia, MongoDB 7 con pipelines de agregación, MySQL) utilizando Prisma 7 y TypeORM."
       },
       {
         "title": "Ingeniería Full-Cycle, Testing & CI/CD",
-        "desc": "Ciclo completo de ingeniería con testing exhaustivo (Vitest, Jest, Playwright E2E, Supertest), containerización con Docker y despliegues continuos automatizados con GitHub Actions."
+        "desc": "Ciclo completo de ingeniería con testing exhaustivo (Vitest, Jest, Playwright E2E, Supertest, pruebas de concurrencia), containerización con Docker y despliegues continuos automatizados con GitHub Actions."
       }
     ]
   },
   "projects": {
     "title": "Proyectos & Innovación",
     "evolutionTitle": "Evolución Tecnológica del Portfolio",
-    "evolutionDesc1": "Este portfolio refleja mi dominio integral en ingeniería Full-Stack, arquitecturas reactivas en tiempo real e Inteligencia Artificial aplicada.",
-    "evolutionDesc2": "Implemento React 19 y React 18 con Vite para interfaces de máximo rendimiento, complementado con NestJS 11, Node.js (Express 5), Symfony 7 y Laravel 12 en el backend.",
-    "evolutionDesc3": "He integrado Google Gemini Multimodal Vision para automatización industrial, WebSockets (Socket.io) para comunicación bidireccional en tiempo real, WhatsApp Meta API y suites de testing con Vitest y Playwright.",
+    "evolutionDesc1": "Este portfolio refleja mi dominio integral en ingeniería Full-Stack, arquitecturas reactivas en tiempo real, trazabilidad industrial e Inteligencia Artificial aplicada.",
+    "evolutionDesc2": "Implemento Next.js 16, React 19 y React 18 con Vite para interfaces de máximo rendimiento, complementado con NestJS 11, Node.js (Express 5), Symfony 7 y Laravel 12 en el backend.",
+    "evolutionDesc3": "He integrado Google Gemini Multimodal Vision, Claude Opus vía OpenRouter, escáneres inalámbricos IoT con OLED, WebSockets (Socket.io) para comunicación bidireccional, Microsoft Entra ID SSO y suites de testing con Vitest y Playwright.",
     "newImplementations": "Nuevas Implementaciones",
     "items": [
+      {
+        "title": "TUUCI Production Planner: Trazabilidad Industrial & IoT",
+        "description": "Sistema integral de trazabilidad y control de producción para manufactura de parasoles de alta gama. Combina ingestión asistida por cámara cenital USB (IPEVO V4K-PRO) con OCR en estación de corte, generación de rutas dinámicas por línea de producto, etiquetado QR/Code128, y orquestación de piso mediante escáneres inalámbricos Wi-Fi con pantallas OLED (modo LOTE e INDIVIDUAL). Impulsado por una máquina de estados finita (FSM) gobernada por datos y dashboard industrial en tiempo real con Socket.io y Microsoft Entra ID SSO.",
+        "tech": "Node.js, Express 5, React 19, TypeScript, Socket.io, SQLite (WAL) / PostgreSQL, Microsoft Entra ID SSO, Tailwind CSS, IoT Wi-Fi Scanners, Vitest"
+      },
       {
         "title": "TUUCI Operations Platform: IA & Gestión Industrial",
         "description": "Plataforma integral de orquestación industrial. Combina un agente inteligente con Google Gemini Vision para extracción automatizada de PDFs complejos, un motor de reglas multicapa para validación de inventario y pedidos en tiempo real, control de stock por BIN/WIP/Pasillo, módulos de Carruseles y Bases, diseño de impresión de movimientos y notificaciones automáticas vía Meta WhatsApp Cloud API y Gmail API.",
         "tech": "Node.js 22, Express 5, Google Gemini Vision, MongoDB 7, Meta WhatsApp API, Gmail API, React 18, Tailwind CSS, Recharts, Vitest, Playwright, Docker"
+      },
+      {
+        "title": "TUUCI Canopy Inspection: Control de Calidad AQL con IA",
+        "description": "Sistema de control de calidad de piso de planta para inspección unitaria de lonas de parasoles. Control de defectos con árbol de causas, muestreo estadístico AQL (Acceptable Quality Limit), disposición final y escaneo inteligente de hojas de ruta de producción asistido por IA generativa multimodal (Claude Opus vía OpenRouter). Arquitectura full-stack en Next.js 16 con autenticación empresarial Entra ID y PostgreSQL 17 vía Prisma 7.",
+        "tech": "Next.js 16, React 19, TypeScript 5.9, OpenRouter (Claude Opus), Prisma 7, PostgreSQL 17, Tailwind 4, Auth.js v5 (Entra ID), Docker"
       },
       {
         "title": "ChronoWar: Card Combat Arena (Real-Time WebSockets)",
@@ -80,7 +94,7 @@
     "backend": "Arquitectura Backend & Real-Time",
     "frontend": "Desarrollo Frontend & Visualización",
     "devops": "Infraestructura, DevOps & Testing",
-    "ai": "IA, Visión & Automatización"
+    "ai": "IA, Visión & Automatización Industrial"
   },
   "education": {
     "title": "Educación",

@@ -2,11 +2,12 @@ import { useLanguage } from '../context/LanguageContext';
 
 const skillGroups = [
     { title: { es: 'Lenguajes & Core', en: 'Languages & Core' }, items: ['TypeScript 5+', 'JavaScript (ES2024+)', 'Python', 'MQL4 / C++', 'PHP 8+', 'SQL'] },
-    { title: { es: 'IA, Visión & Automatización', en: 'AI, Vision & Automation' }, items: ['Google Gemini Vision', 'Autonomous AI Agents', 'PDF Parsing & OCR', 'Meta WhatsApp API', 'Gmail API', 'Reglas Lógicas Multicapa'] },
-    { title: { es: 'Backend & Real-Time', en: 'Backend & Real-Time' }, items: ['NestJS 11', 'Node.js (Express 5)', 'WebSockets (Socket.io)', 'Symfony 7.4', 'Laravel 12', 'JWT & Security'] },
-    { title: { es: 'Bases de Datos & ORMs', en: 'Databases & ORMs' }, items: ['MongoDB 7 (Aggregation)', 'PostgreSQL', 'MySQL', 'Prisma ORM 6', 'TypeORM', 'Supabase'] },
-    { title: { es: 'Frontend & Visualización', en: 'Frontend & Visualization' }, items: ['React 19 / 18', 'TanStack Query v5', 'Zustand v5', 'Zod', 'Tailwind CSS', 'Framer Motion', 'Recharts'] },
-    { title: { es: 'Testing & DevOps', en: 'Testing & DevOps' }, items: ['Vitest', 'Playwright (E2E)', 'Docker & Compose', 'GitHub Actions (CI/CD)', 'Jest', 'Supertest', 'Git'] },
+    { title: { es: 'IA, Visión & Automatización', en: 'AI, Vision & Automation' }, items: ['Google Gemini Vision', 'Claude Opus (OpenRouter)', 'Autonomous AI Agents', 'Computer Vision & OCR', 'Meta WhatsApp API', 'Reglas Lógicas Multicapa'] },
+    { title: { es: 'Backend, Real-Time & Seguridad', en: 'Backend, Real-Time & Security' }, items: ['Node.js (Express 5)', 'NestJS 11', 'WebSockets (Socket.io)', 'Microsoft Entra ID (SSO)', 'FSM (Finite State Machines)', 'Symfony 7.4', 'Laravel 12'] },
+    { title: { es: 'Bases de Datos & ORMs', en: 'Databases & ORMs' }, items: ['PostgreSQL 17', 'SQLite (WAL Mode)', 'MongoDB 7 (Aggregation)', 'Prisma ORM 7', 'TypeORM', 'MySQL', 'Supabase'] },
+    { title: { es: 'Frontend & Visualización', en: 'Frontend & Visualization' }, items: ['Next.js 16', 'React 19 / 18', 'TanStack Query v5', 'Zustand v5', 'Zod', 'Tailwind CSS 4', 'Framer Motion', 'Recharts'] },
+    { title: { es: 'IoT & Piso de Planta', en: 'IoT & Shop Floor Systems' }, items: ['Escáneres Wi-Fi Industriales', 'Pantallas OLED', 'Cámaras Cenitales USB', 'Barcode Code128 / QR', 'Modo LOTE & Individual'] },
+    { title: { es: 'Testing & DevOps', en: 'Testing & DevOps' }, items: ['Vitest', 'Playwright (E2E)', 'Docker & Compose', 'GitHub Actions (CI/CD)', 'Jest', 'Supertest', 'Concurrencia'] }
 ];
 
 export default function PrintView() {
