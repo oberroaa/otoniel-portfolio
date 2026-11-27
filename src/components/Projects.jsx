@@ -20,12 +20,12 @@ import Carousel from "./Carousel";
 
 const PROJECT_ICONS = {
     "avanzyx-5s-audit": <ShieldCheck className="w-5 h-5 text-cyan-400" />,
-    "tuuci-material-handler": <Warehouse className="w-5 h-5 text-blue-400" />,
-    "tuuci-production-planner": <ScanBarcode className="w-5 h-5 text-emerald-400" />,
-    "tuuci-canopy-inspection": <ClipboardCheck className="w-5 h-5 text-purple-400" />,
+    "material-handler": <Warehouse className="w-5 h-5 text-blue-400" />,
+    "production-planner": <ScanBarcode className="w-5 h-5 text-emerald-400" />,
+    "canopy-inspection": <ClipboardCheck className="w-5 h-5 text-purple-400" />,
     "chronowar": <Swords className="w-5 h-5 text-rose-400" />,
     "sync-flow": <Kanban className="w-5 h-5 text-indigo-400" />,
-    "tuuci-operations-platform": <Bot className="w-5 h-5 text-sky-400" />,
+    "industrial-ops-platform": <Bot className="w-5 h-5 text-sky-400" />,
     "quantitative-trading": <TrendingUp className="w-5 h-5 text-emerald-400" />,
     "tokenization-ico": <Coins className="w-5 h-5 text-amber-400" />,
     "aei-fundicion": <Factory className="w-5 h-5 text-orange-400" />,

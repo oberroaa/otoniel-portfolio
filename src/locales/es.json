@@ -35,7 +35,7 @@
       },
       {
         "title": "Trazabilidad Industrial, FSM, IoT & Sincronización ERP",
-        "desc": "Sistemas de piso de planta (TUUCI): cámaras cenitales USB con OCR, escáneres inalámbricos Wi-Fi con pantallas OLED, tableros Kanban diarios por departamento, máquinas de estado data-driven y puentes automatizados hacia ERP (Infor CloudSuite SyteLine) con colas FIFO atómicas."
+        "desc": "Sistemas de piso de planta para manufactura de precisión: cámaras cenitales USB con OCR, escáneres inalámbricos Wi-Fi con pantallas OLED, tableros Kanban diarios por departamento, máquinas de estado data-driven y puentes automatizados hacia ERP (Infor CloudSuite SyteLine) con colas FIFO atómicas."
       },
       {
         "title": "IA Multimodal, Visión Computacional & Control de Calidad",
@@ -56,7 +56,7 @@
     "evolutionTitle": "Evolución Tecnológica del Portfolio",
     "evolutionDesc1": "Este portfolio refleja mi trabajo activo en arquitectura Full-Stack y Mobile, sistemas industriales de trazabilidad, automatización con ERP e Inteligencia Artificial multimodal aplicada a producción real.",
     "evolutionDesc2": "Combino Next.js 16, React 19/18, Vite 8/7/6 y Capacitor (iOS/Android) en el cliente con Express 5, NestJS 11, Supabase, Symfony 7 y Laravel 12 en el servidor, respaldados por PostgreSQL 17, MongoDB 7, SQLite WAL y Firestore.",
-    "evolutionDesc3": "Avanzyx 5S Audit Pro (Clean/Hexagonal + Capacitor + Vertex AI + Stripe), TUUCI Material Handler v1.1 (puente atómico ERP Infor SyteLine + tablet OCR), SyncFlow Kanban en React 19 + Vite 8 + Supabase, tablero diario/reconciliación en Production Planner, evidencia fotográfica offline en Canopy Inspection y Batalla Campal + puente MT4 en ChronoWar.",
+    "evolutionDesc3": "Avanzyx 5S Audit Pro (Clean/Hexagonal + Capacitor + Vertex AI + Stripe), Material Handler v1.1 (puente atómico ERP Infor SyteLine + tablet OCR), SyncFlow Kanban en React 19 + Vite 8 + Supabase, tablero diario/reconciliación en MES Production Planner, evidencia fotográfica offline en Canopy Inspection QC y Batalla Campal + puente MT4 en ChronoWar.",
     "newImplementations": "Implementaciones Recientes",
     "featuredBadge": "Destacado",
     "carouselPrev": "Proyecto anterior",
@@ -70,23 +70,23 @@
         "tech": "TypeScript, Express 5, React 18, Vite 6, SQLite WAL / Firestore, Vertex AI (Gemini & Claude), BigQuery, Stripe, Capacitor (iOS/Android), Zod, Recharts, Vitest"
       },
       {
-        "id": "tuuci-material-handler",
-        "image": "/projects-showcase/tuuci-material-handler.png",
-        "title": "TUUCI Material Handler & Puente ERP SyteLine (v1.1)",
+        "id": "material-handler",
+        "image": "/projects-showcase/material-handler.png",
+        "title": "Material Handler & Puente ERP SyteLine (v1.1)",
         "description": "Plataforma operativa de manejo de materiales para planta industrial (v1.1.0). Integra inspección Crane Safety, gestión de Carruseles rotativos, Aisle Auditor para tablets rugerizadas con OCR (Tesseract.js), Receiving/Putaway atómico, Monitor de Líneas para supervisores con alertas SSE en tiempo real, reportes de scrap/diferencias, motor de reglas IA para PDFs y puente de sincronización automatizada hacia Infor CloudSuite SyteLine mediante Playwright, cola FIFO atómica en MongoDB, idempotencia y Microsoft Entra ID SSO.",
         "tech": "Node.js, Express, React 18, TypeScript, Vite 7, MongoDB, Playwright, Tesseract.js, Microsoft Entra ID (MSAL), SSE, Recharts, Vitest"
       },
       {
-        "id": "tuuci-production-planner",
-        "image": "/projects-showcase/tuuci-planner.png",
-        "title": "TUUCI Production Planner: Trazabilidad Industrial & IoT",
+        "id": "production-planner",
+        "image": "/projects-showcase/production-planner.png",
+        "title": "MES Production Planner: Trazabilidad Industrial & IoT",
         "description": "Sistema integral MES de trazabilidad y control de producción para manufactura de parasoles de alta gama. Combina ingestión asistida por cámara cenital USB (IPEVO V4K-PRO) con OCR en estación de corte, soporte multi-ruta por línea, etiquetado QR/Code128, escáneres inalámbricos Wi-Fi con pantallas OLED (modos LOTE e INDIVIDUAL), tablero Kanban diario por departamento y Fase 3 de cierre y reconciliación atómica de lotes (audit-lote). Impulsado por FSM data-driven, KPIs en vivo con Socket.io, i18next y Entra ID SSO.",
         "tech": "Node.js, Express 5, React 18, TypeScript, Socket.io, PostgreSQL / SQLite (WAL), Microsoft Entra ID SSO, i18next, Recharts, IoT Wi-Fi Scanners, Vitest"
       },
       {
-        "id": "tuuci-canopy-inspection",
+        "id": "canopy-inspection",
         "image": "/projects-showcase/canopy-inspection.png",
-        "title": "TUUCI Canopy Inspection: Control de Calidad AQL con IA",
+        "title": "Canopy Inspection QC: Control de Calidad AQL con IA",
         "description": "Sistema de aseguramiento de calidad en piso de planta en modo día de alto contraste para inspección unitaria de lonas. Incluye muestreo estadístico AQL (ISO 2859-1 / ANSI Z1.4), Pareto de defectos, captura offline-first en outbox de hasta 5 fotos de evidencia por unidad con respaldo en volumen persistente, filtros rápidos por chips y escaneo inteligente de hojas de ruta con Claude Opus 5 vía OpenRouter protegido por compuerta Golden Evaluation Set en servidor. Full-stack en Next.js 16 con Entra ID y PostgreSQL 17 vía Prisma 7.",
         "tech": "Next.js 16, React 19, TypeScript 5.9, OpenRouter (Claude Opus 5), Prisma 7, PostgreSQL 17, Tailwind 4, Auth.js v5 (Entra ID), Docker, Tailscale, Playwright"
       },
@@ -105,9 +105,9 @@
         "tech": "React 19, Vite 8, Supabase (Auth & Realtime), @hello-pangea/dnd, Framer Motion, GitHub REST API, Lucide React, Oxlint"
       },
       {
-        "id": "tuuci-operations-platform",
+        "id": "industrial-ops-platform",
         "image": "/projects-showcase/gmail-pdf-agent.png",
-        "title": "TUUCI Operations Platform: Motor Dual PDF & Agente IA",
+        "title": "Industrial Operations Platform: Motor Dual PDF & Agente IA",
         "description": "Plataforma industrial de inteligencia documental y control de inventario dividida en panel administrativo y agente autónomo programado. Implementa doble motor de análisis: parser determinista por coordenadas para órdenes de producción de lonas y motor LLM configurable (Google Gemini Vision) para PDFs variables de proveedores. Gestiona inventario por BIN/WIP/Bases con tablas de desglose, operaciones masivas, Microsoft Entra ID SSO y notificaciones automáticas por Meta WhatsApp Cloud API y Gmail API.",
         "tech": "Node.js 22, Express 5, Google Gemini Vision, MongoDB 7, Meta WhatsApp API, Gmail API, Microsoft Entra ID, React 18, Tailwind CSS, Recharts, Playwright, Docker"
       },
