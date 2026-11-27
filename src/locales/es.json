@@ -1,13 +1,25 @@
 {
+  "nav": {
+    "home": "Inicio",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "skills": "Habilidades",
+    "contact": "Contacto",
+    "toggleLang": "Cambiar idioma",
+    "print": "Imprimir",
+    "savePdf": "Guardar como PDF"
+  },
   "header": {
     "badge": "Disponible para nuevos proyectos",
-    "title": "Ingeniero de Software Senior",
-    "roles": ["Ingeniero Informático", "Full-Stack Engineer", "AI & Backend Architect"],
-    "description": "Ingeniero Informático con más de 12 años de experiencia. Especializado en el diseño de arquitecturas escalables, automatización de procesos industriales mediante IA multimodal, desarrollo de agentes autónomos y sistemas en tiempo real de alta disponibilidad.",
+    "title": "Ingeniero de Software Senior & Arquitecto de Soluciones",
+    "roles": ["Ingeniero Informático", "Full-Stack & Mobile Architect", "AI & Industrial Systems"],
+    "description": "Ingeniero Informático con más de 13 años de experiencia. Especializado en arquitectura Clean/Hexagonal, plataformas SaaS multi-tenant, automatización industrial con IA multimodal, sincronización ERP y sistemas en tiempo real de alta disponibilidad.",
     "profileTitle": "Perfil Profesional",
-    "profileDesc": "Mi enfoque principal es la lógica de negocio robusta, la resiliencia del sistema y la eficiencia operativa. Experto en transformar datos no estructurados en flujos operativos mediante motores de reglas complejos, arquitecturas event-driven, máquinas de estados finitas y testing riguroso.",
+    "profileDesc": "Mi enfoque combina lógica de negocio robusta, resiliencia operativa y diseño limpio. Experto en transformar procesos complejos en plataformas auditables mediante patrones GoF, máquinas de estado finitas (FSM), arquitecturas offline-first, integración con hardware IoT y suites de testing rigurosas.",
     "spec": "Especialización",
-    "specDesc": "Agentes Autónomos de IA, Arquitecturas Real-Time (WebSockets), Sistemas de Trazabilidad Industrial & IoT, Cloud & Testing Automatizado.",
+    "specDesc": "IA Multimodal & Agentes Autónomos, Trazabilidad Industrial & IoT, Sincronización ERP, SaaS Multi-Tenant & Offline-First (Web/Mobile).",
+    "backendTitle": "Backend & Arquitectura",
+    "backendDesc": "Clean/Hexagonal Architecture, Node.js (Express 5), NestJS 11, Next.js 16, PHP (Symfony 7 / Laravel 12), WebSockets & SSE.",
     "location": "Miami, FL",
     "printBtn": "Imprimir / Descargar CV"
   },
@@ -15,86 +27,165 @@
     "title": "Experiencia Laboral",
     "role": "Ingeniero de Software Senior / Arquitecto de Soluciones",
     "period": "2012 – Presente",
-    "summary": "Liderazgo técnico en el diseño, desarrollo y despliegue de soluciones integrales, plataformas de misión crítica, automatización inteligente y trazabilidad de piso de planta.",
+    "summary": "Liderazgo técnico de punta a punta en arquitectura, desarrollo y despliegue de plataformas industriales de misión crítica, productos SaaS multi-tenant con apps móviles, automatización inteligente con IA y sistemas en tiempo real.",
     "items": [
       {
-        "title": "Trazabilidad Industrial, FSM & Dispositivos IoT",
-        "desc": "Arquitectura de sistemas de planta para manufactura de precisión (TUUCI): ingestión asistida por visión/OCR cenital, orquestación de escáneres Wi-Fi con pantallas OLED, máquinas de estado finitas data-driven y dashboards de KPIs en tiempo real con WebSockets."
+        "title": "Arquitectura Clean/Hexagonal, SaaS Multi-Tenant & Mobile",
+        "desc": "Diseño de plataformas empresariales multi-sitio con independencia de proveedor (SQLite WAL / PostgreSQL / Firestore), patrones GoF, sincronización offline-first (IndexedDB), apps iOS/Android con Capacitor, facturación Stripe y cumplimiento B2B."
       },
       {
-        "title": "Orquestación de Agentes IA & Visión Multimodal",
-        "desc": "Diseño de flujos autónomos integrando LLMs (Google Gemini Vision, Claude Opus vía OpenRouter) con APIs industriales, procesamiento de documentos complejos (PDFs, Excel) y control de calidad asistido (AQL)."
+        "title": "Trazabilidad Industrial, FSM, IoT & Sincronización ERP",
+        "desc": "Sistemas de piso de planta (TUUCI): cámaras cenitales USB con OCR, escáneres inalámbricos Wi-Fi con pantallas OLED, tableros Kanban diarios por departamento, máquinas de estado data-driven y puentes automatizados hacia ERP (Infor CloudSuite SyteLine) con colas FIFO atómicas."
       },
       {
-        "title": "Sistemas de Misión Crítica & Real-Time",
-        "desc": "Desarrollo de motores de sincronización y combate en tiempo real con WebSockets (Socket.io) en NestJS/Node.js, autenticación empresarial Microsoft Entra ID (SSO) y plataformas financieras seguras (ICO/KYC)."
+        "title": "IA Multimodal, Visión Computacional & Control de Calidad",
+        "desc": "Orquestación de flujos con Vertex AI (Gemini Vision) y Claude Opus 5 (OpenRouter) con compuertas de evaluación (Golden Set), extracción determinista e inteligente de PDFs, OCR en tablet (Tesseract.js) y muestreo estadístico AQL con evidencia fotográfica."
       },
       {
-        "title": "Arquitecturas de Datos & Rendimiento",
-        "desc": "Modelado de bases de datos relacionales y NoSQL (PostgreSQL 17, SQLite WAL de alta concurrencia, MongoDB 7 con pipelines de agregación, MySQL) utilizando Prisma 7 y TypeORM."
+        "title": "Sistemas Real-Time, Motores de Juego & Integración Financiera",
+        "desc": "Arquitecturas bidireccionales con WebSockets (Socket.io) y SSE en NestJS/Node.js, motor táctico de estrategia en tiempo real con gráficas en vivo (TradingView Lightweight Charts + puente MT4/MQL4), workspaces colaborativos en Supabase y plataformas KYC/ICO."
       },
       {
-        "title": "Ingeniería Full-Cycle, Testing & CI/CD",
-        "desc": "Ciclo completo de ingeniería con testing exhaustivo (Vitest, Jest, Playwright E2E, Supertest, pruebas de concurrencia), containerización con Docker y despliegues continuos automatizados con GitHub Actions."
+        "title": "Calidad, Seguridad Empresarial & CI/CD",
+        "desc": "Autenticación corporativa Microsoft Entra ID (SSO / MSAL / Auth.js v5) y RBAC granular; testing exhaustivo (Vitest, Playwright E2E, Jest, Supertest y pruebas de concurrencia), Docker, Tailscale y entrega continua con GitHub Actions."
       }
     ]
   },
   "projects": {
     "title": "Proyectos & Innovación",
     "evolutionTitle": "Evolución Tecnológica del Portfolio",
-    "evolutionDesc1": "Este portfolio refleja mi dominio integral en ingeniería Full-Stack, arquitecturas reactivas en tiempo real, trazabilidad industrial e Inteligencia Artificial aplicada.",
-    "evolutionDesc2": "Implemento Next.js 16, React 19 y React 18 con Vite para interfaces de máximo rendimiento, complementado con NestJS 11, Node.js (Express 5), Symfony 7 y Laravel 12 en el backend.",
-    "evolutionDesc3": "He integrado Google Gemini Multimodal Vision, Claude Opus vía OpenRouter, escáneres inalámbricos IoT con OLED, WebSockets (Socket.io) para comunicación bidireccional, Microsoft Entra ID SSO y suites de testing con Vitest y Playwright.",
-    "newImplementations": "Nuevas Implementaciones",
+    "evolutionDesc1": "Este portfolio refleja mi trabajo activo en arquitectura Full-Stack y Mobile, sistemas industriales de trazabilidad, automatización con ERP e Inteligencia Artificial multimodal aplicada a producción real.",
+    "evolutionDesc2": "Combino Next.js 16, React 19/18, Vite 8/7/6 y Capacitor (iOS/Android) en el cliente con Express 5, NestJS 11, Supabase, Symfony 7 y Laravel 12 en el servidor, respaldados por PostgreSQL 17, MongoDB 7, SQLite WAL y Firestore.",
+    "evolutionDesc3": "Avanzyx 5S Audit Pro (Clean/Hexagonal + Capacitor + Vertex AI + Stripe), TUUCI Material Handler v1.1 (puente atómico ERP Infor SyteLine + tablet OCR), SyncFlow Kanban en React 19 + Vite 8 + Supabase, tablero diario/reconciliación en Production Planner, evidencia fotográfica offline en Canopy Inspection y Batalla Campal + puente MT4 en ChronoWar.",
+    "newImplementations": "Implementaciones Recientes",
+    "featuredBadge": "Destacado",
+    "carouselPrev": "Proyecto anterior",
+    "carouselNext": "Siguiente proyecto",
     "items": [
       {
+        "id": "avanzyx-5s-audit",
+        "image": "/projects-showcase/5s-audit-pro.png",
+        "title": "Avanzyx Workplace: 5S Zone Audit Pro (SaaS & Mobile)",
+        "description": "Plataforma empresarial multi-tenant y multi-sitio de auditorías 5S diseñada con Arquitectura Clean/Hexagonal, SOLID y patrones GoF (Repository, Adapter, Chain of Responsibility, Factory, Strategy, Observer). Independencia de proveedor (SQLite WAL / PostgreSQL / Firestore), outbox offline-first en IndexedDB, planos CAD/DXF, IA multimodal (Vertex Gemini Vision y Claude Q&A), tour guiado interactivo por rol, facturación Stripe con portal FTC en 1 clic, centro legal B2B y compilación móvil iOS/Android con Capacitor.",
+        "tech": "TypeScript, Express 5, React 18, Vite 6, SQLite WAL / Firestore, Vertex AI (Gemini & Claude), BigQuery, Stripe, Capacitor (iOS/Android), Zod, Recharts, Vitest"
+      },
+      {
+        "id": "tuuci-material-handler",
+        "image": "/projects-showcase/tuuci-material-handler.png",
+        "title": "TUUCI Material Handler & Puente ERP SyteLine (v1.1)",
+        "description": "Plataforma operativa de manejo de materiales para planta industrial (v1.1.0). Integra inspección Crane Safety, gestión de Carruseles rotativos, Aisle Auditor para tablets rugerizadas con OCR (Tesseract.js), Receiving/Putaway atómico, Monitor de Líneas para supervisores con alertas SSE en tiempo real, reportes de scrap/diferencias, motor de reglas IA para PDFs y puente de sincronización automatizada hacia Infor CloudSuite SyteLine mediante Playwright, cola FIFO atómica en MongoDB, idempotencia y Microsoft Entra ID SSO.",
+        "tech": "Node.js, Express, React 18, TypeScript, Vite 7, MongoDB, Playwright, Tesseract.js, Microsoft Entra ID (MSAL), SSE, Recharts, Vitest"
+      },
+      {
+        "id": "tuuci-production-planner",
+        "image": "/projects-showcase/tuuci-planner.png",
         "title": "TUUCI Production Planner: Trazabilidad Industrial & IoT",
-        "description": "Sistema integral de trazabilidad y control de producción para manufactura de parasoles de alta gama. Combina ingestión asistida por cámara cenital USB (IPEVO V4K-PRO) con OCR en estación de corte, generación de rutas dinámicas por línea de producto, etiquetado QR/Code128, y orquestación de piso mediante escáneres inalámbricos Wi-Fi con pantallas OLED (modo LOTE e INDIVIDUAL). Impulsado por una máquina de estados finita (FSM) gobernada por datos y dashboard industrial en tiempo real con Socket.io y Microsoft Entra ID SSO.",
-        "tech": "Node.js, Express 5, React 19, TypeScript, Socket.io, SQLite (WAL) / PostgreSQL, Microsoft Entra ID SSO, Tailwind CSS, IoT Wi-Fi Scanners, Vitest"
+        "description": "Sistema integral MES de trazabilidad y control de producción para manufactura de parasoles de alta gama. Combina ingestión asistida por cámara cenital USB (IPEVO V4K-PRO) con OCR en estación de corte, soporte multi-ruta por línea, etiquetado QR/Code128, escáneres inalámbricos Wi-Fi con pantallas OLED (modos LOTE e INDIVIDUAL), tablero Kanban diario por departamento y Fase 3 de cierre y reconciliación atómica de lotes (audit-lote). Impulsado por FSM data-driven, KPIs en vivo con Socket.io, i18next y Entra ID SSO.",
+        "tech": "Node.js, Express 5, React 18, TypeScript, Socket.io, PostgreSQL / SQLite (WAL), Microsoft Entra ID SSO, i18next, Recharts, IoT Wi-Fi Scanners, Vitest"
       },
       {
-        "title": "TUUCI Operations Platform: IA & Gestión Industrial",
-        "description": "Plataforma integral de orquestación industrial. Combina un agente inteligente con Google Gemini Vision para extracción automatizada de PDFs complejos, un motor de reglas multicapa para validación de inventario y pedidos en tiempo real, control de stock por BIN/WIP/Pasillo, módulos de Carruseles y Bases, diseño de impresión de movimientos y notificaciones automáticas vía Meta WhatsApp Cloud API y Gmail API.",
-        "tech": "Node.js 22, Express 5, Google Gemini Vision, MongoDB 7, Meta WhatsApp API, Gmail API, React 18, Tailwind CSS, Recharts, Vitest, Playwright, Docker"
-      },
-      {
+        "id": "tuuci-canopy-inspection",
+        "image": "/projects-showcase/canopy-inspection.png",
         "title": "TUUCI Canopy Inspection: Control de Calidad AQL con IA",
-        "description": "Sistema de control de calidad de piso de planta para inspección unitaria de lonas de parasoles. Control de defectos con árbol de causas, muestreo estadístico AQL (Acceptable Quality Limit), disposición final y escaneo inteligente de hojas de ruta de producción asistido por IA generativa multimodal (Claude Opus vía OpenRouter). Arquitectura full-stack en Next.js 16 con autenticación empresarial Entra ID y PostgreSQL 17 vía Prisma 7.",
-        "tech": "Next.js 16, React 19, TypeScript 5.9, OpenRouter (Claude Opus), Prisma 7, PostgreSQL 17, Tailwind 4, Auth.js v5 (Entra ID), Docker"
+        "description": "Sistema de aseguramiento de calidad en piso de planta en modo día de alto contraste para inspección unitaria de lonas. Incluye muestreo estadístico AQL (ISO 2859-1 / ANSI Z1.4), Pareto de defectos, captura offline-first en outbox de hasta 5 fotos de evidencia por unidad con respaldo en volumen persistente, filtros rápidos por chips y escaneo inteligente de hojas de ruta con Claude Opus 5 vía OpenRouter protegido por compuerta Golden Evaluation Set en servidor. Full-stack en Next.js 16 con Entra ID y PostgreSQL 17 vía Prisma 7.",
+        "tech": "Next.js 16, React 19, TypeScript 5.9, OpenRouter (Claude Opus 5), Prisma 7, PostgreSQL 17, Tailwind 4, Auth.js v5 (Entra ID), Docker, Tailscale, Playwright"
       },
       {
-        "title": "ChronoWar: Card Combat Arena (Real-Time WebSockets)",
-        "description": "Juego de estrategia táctico con motor de combate Match-3 reactivo y multijugador en tiempo real con WebSockets (Socket.io). Tablero 8×8 con 4 razas, cascadas dinámicas con multiplicadores de combo, IA enemiga con ponderación racial, sistema de habilidades en JSON, mecánicas de veneno/escudo/curación y arquitectura backend modular en NestJS con TypeORM y MySQL/PostgreSQL.",
-        "tech": "React 19, TypeScript, NestJS 11, Socket.io, TypeORM, MySQL, PostgreSQL, Zustand, Framer Motion, Styled Components, Vite"
+        "id": "chronowar",
+        "image": "/projects-showcase/chronowar.png",
+        "title": "ChronoWar: Imperio, Batalla Campal & Arena Real-Time",
+        "description": "Juego web de estrategia táctica y gestión de imperios con 4 razas canónicas (Valdari, GorKar, Sylvaran, Mortharim) y multijugador en tiempo real por WebSockets. Incorpora vista interactiva de Aldea/Imperio, Batalla Campal en tablero táctico 7×7 (torres capturables, altar central de invocación, sinergias por adyacencia, habilidades con maná, talismanes raciales, repetición secuencial y modo IA auto-play), modo Historia con Crónicas e integración de mercado en vivo mediante TradingView Lightweight Charts conectado al puente MT4 (Games.mq4).",
+        "tech": "React 19, TypeScript, NestJS 11, Socket.io, TypeORM, PostgreSQL, Zustand, Framer Motion, Styled Components, TradingView Lightweight Charts, Vite, Jest, Vitest"
       },
       {
+        "id": "sync-flow",
+        "image": "/projects-showcase/sync-flow.png",
+        "title": "SyncFlow: Workspace Colaborativo Kanban & Analítica",
+        "description": "Plataforma moderna de gestión de proyectos y flujos de trabajo en tiempo real construida sobre React 19, Vite 8 y Supabase. Ofrece tableros Kanban drag-and-drop con columnas personalizables, vistas de Calendario y Tabla, panel de Analítica imprimible, diagramas interactivos de flujo por proyecto, explorador integrado de repositorios de GitHub, control de acceso por roles (RBAC) multi-proyecto y espejo resiliente offline en almacenamiento local.",
+        "tech": "React 19, Vite 8, Supabase (Auth & Realtime), @hello-pangea/dnd, Framer Motion, GitHub REST API, Lucide React, Oxlint"
+      },
+      {
+        "id": "tuuci-operations-platform",
+        "image": "/projects-showcase/gmail-pdf-agent.png",
+        "title": "TUUCI Operations Platform: Motor Dual PDF & Agente IA",
+        "description": "Plataforma industrial de inteligencia documental y control de inventario dividida en panel administrativo y agente autónomo programado. Implementa doble motor de análisis: parser determinista por coordenadas para órdenes de producción de lonas y motor LLM configurable (Google Gemini Vision) para PDFs variables de proveedores. Gestiona inventario por BIN/WIP/Bases con tablas de desglose, operaciones masivas, Microsoft Entra ID SSO y notificaciones automáticas por Meta WhatsApp Cloud API y Gmail API.",
+        "tech": "Node.js 22, Express 5, Google Gemini Vision, MongoDB 7, Meta WhatsApp API, Gmail API, Microsoft Entra ID, React 18, Tailwind CSS, Recharts, Playwright, Docker"
+      },
+      {
+        "id": "quantitative-trading",
+        "image": "/projects-showcase/trading-bot.png",
+        "title": "Trading Cuantitativo & Puente Real-Time MT4 (MQL4)",
+        "description": "Suite de algoritmos cuantitativos automatizados en MetaTrader 4. Incluye Expert Advisor v1.1 para índices (DJ30) con gestión de canasta híbrida bot+manual por objetivo USD, cobertura dinámica, monitoreo adaptativo de spreads, filtro de cierre de mes y análisis técnico multitemporal (EMA, MACD, RSI, Ichimoku, Bollinger, ZigZag), complementado por el servicio puente Games.mq4 que transmite velas históricas y órdenes en tiempo real desde MT4 hacia APIs web seguras.",
+        "tech": "MQL4, MetaTrader 4, Quantitative Analysis, Risk & Basket Engine, HTTP Real-Time Bridge, Multi-Indicator Analysis"
+      },
+      {
+        "id": "tokenization-ico",
+        "image": "/projects-showcase/ico-platform.png",
         "title": "Plataforma de Tokenización & Crowdfunding (KYC / ICO)",
-        "description": "Infraestructura financiera de alta disponibilidad para preventa de tokens y gestión de inversores. Diseñada con enfoque 'Security-First': validación estricta de esquemas con Zod, gestión de estado asíncrono con TanStack Query v5 y Zustand, autenticación JWT con control de tasa (rate-limiting) y flujo de verificación KYC automatizado con almacenamiento encriptado.",
-        "tech": "Express, TypeScript, Prisma ORM 6, PostgreSQL, Zod, TanStack Query v5, Zustand, React, Tailwind CSS"
+        "description": "Infraestructura financiera de alta disponibilidad para preventa de tokens y gestión de inversores. Diseñada con enfoque 'Security-First': validación estricta de esquemas con Zod, gestión de estado asíncrono con TanStack Query v5 y Zustand, autenticación JWT con Helmet y rate-limiting, y flujo de verificación KYC automatizado con almacenamiento seguro de documentos.",
+        "tech": "Express, TypeScript, Prisma ORM, PostgreSQL, Zod, TanStack Query v5, Zustand, React, Tailwind CSS, Helmet"
       },
       {
-        "title": "Algoritmos de Trading Cuantitativo (MT4 – MQL4)",
-        "description": "Sistemas de trading cuantitativo automatizado de nivel institucional. Implementa cobertura (hedging), monitoreo adaptativo de spreads, protección estricta de equidad, mapas de tickets para cierre optimizado y trailing stop dinámico. Integra análisis técnico multitemporal (EMA, MACD, RSI, Ichimoku, Bollinger, ZigZag) para ejecución de alta precisión y mínima latencia.",
-        "tech": "MQL4, MetaTrader 4, Quantitative Analysis, Risk Management Engine, Multi-Indicator Analysis"
-      },
-      {
+        "id": "aei-fundicion",
+        "image": "/projects-showcase/aei-fundicion.png",
         "title": "AEI Fundición: Monitoreo Industrial (Symfony 7 & Laravel 12)",
-        "description": "Sistema industrial de monitorización y trazabilidad en tiempo real para el proceso de fundición y mezclado. Desarrollado en dos implementaciones completas e idénticas (Symfony 7 y Laravel 12) para demostrar dominio en ambos ecosistemas. Controla fases ('trompos') calculando volúmenes de colada, duraciones operativas y eficiencias con interfaces reactivas en Alpine.js y Tailwind CSS.",
+        "description": "Sistema industrial de monitorización y trazabilidad en tiempo real para el proceso de fundición y mezclado. Desarrollado en dos implementaciones completas e idénticas (Symfony 7 y Laravel 12) para demostrar dominio equivalente en ambos ecosistemas PHP. Controla fases ('trompos') calculando volúmenes de colada, duraciones operativas y eficiencias con interfaces reactivas en Alpine.js y Tailwind CSS.",
         "tech": "Symfony 7.4 / Laravel 12, PHP 8+, Tailwind CSS, Alpine.js, Doctrine / Eloquent ORM, SQLite"
       },
       {
+        "id": "aei-sislog",
+        "image": "/projects-showcase/aei-sislog.png",
         "title": "AEI Sislog: Control de Logística y Almacén",
-        "description": "Plataforma corporativa para el control de entrada de mercancías y planificación logística ('SISLOG'). Integra autenticación unificada por LDAP corporativo. Automatiza la importación de datos a través de hojas de cálculo de gran tamaño (PhpSpreadsheet), gestionando facturas de importación/locales, listas de empaque, números de BL (conocimiento de embarque) y partes de entrada.",
-        "tech": "Symfony 5.2, PHP, LDAP SSO, PhpSpreadsheet, KnpPaginator, Doctrine ORM, MySQL"
+        "description": "Plataforma corporativa para el control de entrada de mercancías y planificación logística ('SISLOG'). Integra autenticación unificada por LDAP corporativo y automatiza la importación masiva desde hojas de cálculo Excel (PhpSpreadsheet), gestionando facturas locales/importación, listas de empaque, conocimientos de embarque (BL) y partes de entrada.",
+        "tech": "Symfony / Laravel, PHP 8+, LDAP SSO, PhpSpreadsheet, KnpPaginator, Doctrine / Eloquent ORM, MySQL"
       }
     ]
   },
   "skills": {
     "title": "Habilidades Técnicas",
-    "backend": "Arquitectura Backend & Real-Time",
-    "frontend": "Desarrollo Frontend & Visualización",
-    "devops": "Infraestructura, DevOps & Testing",
-    "ai": "IA, Visión & Automatización Industrial"
+    "groups": [
+      {
+        "id": "languages",
+        "title": "Lenguajes & Core",
+        "items": ["TypeScript 5.9", "JavaScript (ES2024+)", "Python", "MQL4 / C++", "PHP 8+", "SQL"]
+      },
+      {
+        "id": "ai",
+        "title": "IA Multimodal, Visión & Automatización",
+        "items": ["Vertex AI (Gemini Vision)", "Claude Opus 5 (OpenRouter)", "Autonomous AI Agents", "Golden Eval Gates", "Computer Vision & OCR (Tesseract.js)", "Infor SyteLine ERP Bridge", "Meta WhatsApp & Gmail APIs"]
+      },
+      {
+        "id": "backend",
+        "title": "Arquitectura Backend & Real-Time",
+        "items": ["Clean / Hexagonal & GoF", "Node.js (Express 5)", "NestJS 11", "WebSockets (Socket.io) & SSE", "Microsoft Entra ID (SSO / MSAL)", "Finite State Machines (FSM)", "Symfony 7.4 & Laravel 12", "Stripe Billing & Webhooks"]
+      },
+      {
+        "id": "databases",
+        "title": "Bases de Datos, Analytics & ORMs",
+        "items": ["PostgreSQL 17", "SQLite (WAL Mode)", "MongoDB 7 (Atomic Queues)", "Firestore & BigQuery", "Supabase (Auth & Realtime)", "Prisma ORM 7", "TypeORM", "MySQL"]
+      },
+      {
+        "id": "frontend",
+        "title": "Frontend, Mobile & Visualización",
+        "items": ["Next.js 16", "React 19 / 18", "Vite 8 / 7 / 6", "Capacitor (iOS & Android)", "Offline-First (IndexedDB)", "TanStack Query v5 & Zustand", "Zod & Tailwind CSS 4", "Recharts & Lightweight Charts"]
+      },
+      {
+        "id": "iot",
+        "title": "IoT & Operaciones de Piso de Planta",
+        "items": ["Escáneres Wi-Fi Industriales", "Pantallas OLED I2C", "Cámaras Cenitales USB (IPEVO)", "Barcode Code128 / QR", "Tablets Rugerizadas", "CAD / DXF Rasterization"]
+      },
+      {
+        "id": "devops",
+        "title": "Testing, Seguridad & DevOps",
+        "items": ["Vitest & Jest", "Playwright (E2E & RPA)", "Supertest & Stress Testing", "Docker & Tailscale", "GitHub Actions (CI/CD)", "Oxlint & ESLint", "Compliance B2B / WCAG AA"]
+      }
+    ]
+  },
+  "print": {
+    "profile": "Perfil Profesional",
+    "featuredProjects": "Proyectos Destacados",
+    "stackLabel": "Stack:",
+    "contact": "Contacto"
   },
   "education": {
     "title": "Educación",

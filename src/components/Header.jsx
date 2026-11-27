@@ -1,20 +1,17 @@
 import { useLanguage } from "../context/LanguageContext";
 import { motion } from "framer-motion";
-import { 
-    Mail, 
-    ExternalLink, 
-    Code2, 
-    MapPin, 
-    Terminal, 
-    Cpu, 
-    Globe, 
-    Languages,
-    Sparkles,
-    Printer
+import {
+    Mail,
+    ExternalLink,
+    Code2,
+    MapPin,
+    Terminal,
+    Cpu,
+    Globe
 } from "lucide-react";
 
 export default function Header() {
-    const { language, toggleLanguage, t: dictionary } = useLanguage();
+    const { t: dictionary } = useLanguage();
     const t = dictionary.header;
 
     const containerVariants = {
@@ -33,17 +30,17 @@ export default function Header() {
     };
 
     return (
-        <motion.section 
+        <motion.section
             className="hero"
             variants={containerVariants}
             initial="hidden"
             animate="visible"
         >
-            <motion.div 
+            <motion.div
                 className="header-main-grid"
                 variants={itemVariants}
             >
-                <motion.div 
+                <motion.div
                     className="profile-box"
                     whileHover={{ scale: 1.02 }}
                 >
@@ -57,7 +54,7 @@ export default function Header() {
                     <motion.h1 variants={itemVariants} className="name-title">
                         {dictionary.meta?.name || "OTONIEL BERROA"}
                     </motion.h1>
-                    
+
                     <motion.div variants={itemVariants} className="role-badges">
                         {t.roles.map((role, i) => (
                             <span key={i} className="role-tag">{role}</span>
@@ -80,10 +77,10 @@ export default function Header() {
                     <span>oberroaa@gmail.com</span>
                 </a>
                 <div className="social-links-group">
-                    <a href="https://linkedin.com/in/otoniel-berroa" target="_blank" rel="noopener noreferrer" className="icon-link">
+                    <a href="https://linkedin.com/in/otoniel-berroa" target="_blank" rel="noopener noreferrer" className="icon-link" aria-label="LinkedIn">
                         <ExternalLink className="w-5 h-5" />
                     </a>
-                    <a href="https://github.com/oberroaa" target="_blank" rel="noopener noreferrer" className="icon-link">
+                    <a href="https://github.com/oberroaa" target="_blank" rel="noopener noreferrer" className="icon-link" aria-label="GitHub">
                         <Code2 className="w-5 h-5" />
                     </a>
                     <div className="loc-tag">
@@ -110,13 +107,12 @@ export default function Header() {
                     <div className="spec-item">
                         <div className="spec-header">
                             <Globe className="w-5 h-5 text-emerald-400" />
-                            <strong>Backend</strong>
+                            <strong>{t.backendTitle}</strong>
                         </div>
-                        <p>NestJS, Node.js (ESM), PHP (Symfony/Laravel), Escalabilidad.</p>
+                        <p>{t.backendDesc}</p>
                     </div>
                 </div>
             </motion.div>
         </motion.section>
     );
 }
-

@@ -1,11 +1,10 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '../context/LanguageContext';
-import { 
-    Home, 
-    Briefcase, 
-    Layout, 
-    MessageSquare, 
+import {
+    Home,
+    Briefcase,
+    Layout,
+    MessageSquare,
     Globe,
     Printer,
     FileDown
@@ -15,14 +14,14 @@ export default function Navbar() {
     const { language, toggleLanguage, t } = useLanguage();
 
     const navItems = [
-        { icon: <Home className="w-5 h-5" />, label: 'Inicio', href: '#header' },
-        { icon: <Briefcase className="w-5 h-5" />, label: 'Experiencia', href: '#experience' },
-        { icon: <Layout className="w-5 h-5" />, label: 'Proyectos', href: '#projects' },
-        { icon: <MessageSquare className="w-5 h-5" />, label: 'Contacto', href: '#contact' },
+        { icon: <Home className="w-5 h-5" />, label: t.nav.home, href: '#header' },
+        { icon: <Briefcase className="w-5 h-5" />, label: t.nav.experience, href: '#experience' },
+        { icon: <Layout className="w-5 h-5" />, label: t.nav.projects, href: '#projects' },
+        { icon: <MessageSquare className="w-5 h-5" />, label: t.nav.contact, href: '#contact' }
     ];
 
     return (
-        <motion.nav 
+        <motion.nav
             className="floating-navbar"
             initial={{ y: 100, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
@@ -31,18 +30,26 @@ export default function Navbar() {
             <div className="nav-container">
                 <div className="nav-links">
                     {navItems.map((item, i) => (
-                        <a key={i} href={item.href} className="nav-item">
+                        <a
+                            key={i}
+                            href={item.href}
+                            className="nav-item"
+                            title={item.label}
+                            aria-label={item.label}
+                        >
                             {item.icon}
                         </a>
                     ))}
                 </div>
-                
+
                 <div className="nav-divider"></div>
 
-                <button 
+                <button
+                    type="button"
                     onClick={toggleLanguage}
                     className="lang-toggle-nav"
-                    title={language === 'es' ? 'Cambiar idioma' : 'Change language'}
+                    title={t.nav.toggleLang}
+                    aria-label={t.nav.toggleLang}
                 >
                     <Globe className="w-5 h-5" />
                     <span>{language.toUpperCase()}</span>
@@ -52,13 +59,16 @@ export default function Navbar() {
 
                 <div className="nav-actions">
                     <button
+                        type="button"
                         onClick={() => window.print()}
                         className="nav-action-btn"
-                        title={language === 'es' ? 'Imprimir' : 'Print'}
+                        title={t.nav.print}
+                        aria-label={t.nav.print}
                     >
                         <Printer className="w-5 h-5" />
                     </button>
                     <button
+                        type="button"
                         onClick={() => {
                             const prevTitle = document.title;
                             document.title = 'Otoniel_Berroa_Portfolio';
@@ -66,7 +76,8 @@ export default function Navbar() {
                             document.title = prevTitle;
                         }}
                         className="nav-action-btn pdf"
-                        title={language === 'es' ? 'Guardar como PDF' : 'Save as PDF'}
+                        title={t.nav.savePdf}
+                        aria-label={t.nav.savePdf}
                     >
                         <FileDown className="w-5 h-5" />
                     </button>
